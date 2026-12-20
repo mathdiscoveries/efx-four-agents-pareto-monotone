@@ -1,0 +1,22 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "EFXFourAgents.b7_refutes_conjecture_e",
+    "EFXFourAgents.b7_has_complete_efx0_and_efxplus_extension",
+    "EFXFourAgents.b7_strictly_positive_refutes_pareto_completion",
+    "EFXFourAgents.conjecture_e_fails_all_m_ge_7",
+    "EFXFourAgents.envied_pool_reduction",
+    "EFXFourAgents.conjecture_e_holds_m_le_n_add_2",
+    "EFXFourAgents.distinct_favourites_efx0_reduction",
+    "EFXFourAgents.hall_favourites_implies_efx0_from_smaller",
+    "EFXFourAgents.single_wanter_unenvied_extension",
+    "EFXFourAgents.nondegenerate_perturbation_preserves_efx0_and_unenvied"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

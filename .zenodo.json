@@ -1,0 +1,37 @@
+{
+  "title": "4-Agent Additive EFX and Pareto-Monotone Completion Dichotomy (Lean 4 Formalization)",
+  "upload_type": "software",
+  "license": "Apache-2.0",
+  "creators": [
+    {
+      "name": "Hughes, Tyler B.",
+      "orcid": "0000-0001-6221-9014"
+    }
+  ],
+  "description": "Pure-kernel Lean 4 formalization of the Pareto-monotone EFX0 completion dichotomy for 4 restricted additive agents and structural EFX0 reductions: proves unconditional completion for n >= 2 additive agents and m <= n + 2 items (including envied pools via itemwise-unenvied pool reduction), refutes completion for all m >= 7 via the 4-agent 7-item restricted additive witness B7 and zero-valued padding, proves EFX0/EFX+ separation on B7 and a separate strictly positive 7-item 2-level scaling refutation (where strict positivity makes EFX0 and EFX+ coincide), and formalizes distinct-favourites, Hall-sufficiency, single-wanter, and tie-breaking reductions. Generated and checked by AI systems. No human mathematician has yet refereed the proof.",
+  "keywords": [
+    "Lean 4",
+    "formalization",
+    "fair division",
+    "EFX",
+    "envy-freeness up to any item",
+    "combinatorics"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://doi.org/10.1137/19M124397X",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://doi.org/10.1145/988772.988792",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://doi.org/10.1145/3616009",
+      "relation": "references",
+      "resource_type": "publication-article"
+    }
+  ]
+}

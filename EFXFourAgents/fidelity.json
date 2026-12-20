@@ -1,0 +1,442 @@
+{
+  "schema_version": 2,
+  "target": "EFXFourAgents",
+  "spec_module": "Challenge",
+  "sources_sha256": "ec24ae95823070040ffaefb69b5b386ec23930cb536be9d2fa3b72aec27e8d38",
+  "discipline": "econ-finance",
+  "verdict": "PASS",
+  "blocking_reds": 0,
+  "open_problems": [],
+  "external_hypotheses": [],
+  "scope": {
+    "axiom_reports": 113,
+    "specification_definitions": 21,
+    "compared_theorems": 10,
+    "supporting": 103,
+    "note": "axiom_reports counts standalone #print axioms queries in Verify.lean, not every public declaration."
+  },
+  "out_of_scope_note": "BARRIERS.md excludes general complete EFX0 existence for four additive agents with at least ten goods, general Pareto-monotone EFX+ completion for restricted additive profiles, and separate finite computational searches over restricted families.",
+  "claims": [
+    {
+      "claim_id": "C1",
+      "informal_statement": "The explicit 4-agent, 7-item restricted additive instance `B7` (prices `3, 10, 5, 5, 9, 12, 1`, wanted sets `{b,d,e}`, `{c,e,f}`, `{a,b,c,g}`, `{a,d,f}`) has a partial EFX0 split `X_0={b}, X_1={f}, X_2={c,g}, X_3={a,d}` with unenvied leftover pool `{e}` that admits no complete EFX0 allocation leaving every agent at least as well off.",
+      "lean_theorem": "EFXFourAgents.b7_refutes_conjecture_e",
+      "lean_statement_sha256": "b14db64e6c4fb1cdfc69f4796dbb6c191e4357a58110c573ca1cfd50fd44b1fe",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "is_main": true,
+      "witness_coverage": "inapplicable",
+      "nonvacuous_witness": ""
+    },
+    {
+      "claim_id": "C2",
+      "informal_statement": "`B7` nevertheless admits a complete EFX0 allocation, and `b7Start` admits a Pareto-monotone EFX+ completion; together with C1 this shows the refutation does not refute 4-agent EFX0 existence and relies on zero-valued item removal in EFX0 vs EFX+. The Lean statement asserts existence only; `{a,e,g}, {f}, {b}, {c,d}` and `{b,e}, {f}, {c,g}, {a,d}` are example witnesses checked by enumeration.",
+      "lean_theorem": "EFXFourAgents.b7_has_complete_efx0_and_efxplus_extension",
+      "lean_statement_sha256": "7df7f8d5265cb6304a6867384debe697601a3590a54e9aab53065cdc3fe923fc",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "is_main": true,
+      "witness_coverage": "inapplicable",
+      "nonvacuous_witness": ""
+    },
+    {
+      "claim_id": "C3",
+      "informal_statement": "Replacing unwanted items' values by `1` and wanted items' values by `100 p_g` yields a strictly positive additive profile (where EFX0 and EFX+ coincide) in which `b7Start` is still a partial EFX0 split with unenvied pool `{e}` admitting no Pareto-monotone completion.",
+      "lean_theorem": "EFXFourAgents.b7_strictly_positive_refutes_pareto_completion",
+      "lean_statement_sha256": "98af51d31c4073d6a7822a4f16ab07153943696c894ab7e92de670bd6ae60014",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "is_main": true,
+      "witness_coverage": "inapplicable",
+      "nonvacuous_witness": ""
+    },
+    {
+      "claim_id": "C4",
+      "informal_statement": "Padding `B7` with `k` unwanted items (placed in `X_2`) yields, for every `m = 7 + k ≥ 7`, a 4-agent restricted additive instance and partial EFX0 split with unenvied pool of size 1 admitting no Pareto-monotone EFX0 completion.",
+      "lean_theorem": "EFXFourAgents.conjecture_e_fails_all_m_ge_7",
+      "lean_statement_sha256": "2182a2cf1cfe8810e1f9a37cdef4be089c0c17bb45f0a185e6bed6aa5ae72aa4",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "is_main": true,
+      "witness_coverage": "inapplicable",
+      "nonvacuous_witness": ""
+    },
+    {
+      "claim_id": "C5",
+      "informal_statement": "For any `n` agents, `m` items, and nonnegative additive valuations, every partial EFX0 split can be replaced, with every agent's own value weakly increasing, by either a complete EFX0 allocation or a partial EFX0 split with a nonempty unenvied pool. The Lean statement asserts this endpoint only; envy-cycle rotations and source-to-envier path shifts are the proof method.",
+      "lean_theorem": "EFXFourAgents.envied_pool_reduction",
+      "lean_statement_sha256": "ef3aefdaf1aabc036048a9aa157e8826f1d3ff323dbc14d5fb0d479ce957ce5b",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "is_main": false,
+      "witness_coverage": "required",
+      "nonvacuous_witness": "EFXFourAgents.envied_pool_reduction_nonvacuous"
+    },
+    {
+      "claim_id": "C6",
+      "informal_statement": "For any `n ≥ 2` agents, `m ≤ n + 2` items, and any nonnegative additive valuations (with ties, zeros, and envied pools allowed), every partial EFX0 split extends to a complete EFX0 allocation leaving nobody worse off. Combined with C4, `m = 7` is sharp for 4 restricted agents.",
+      "lean_theorem": "EFXFourAgents.conjecture_e_holds_m_le_n_add_2",
+      "lean_statement_sha256": "d7a85c685f8a37529f51bbc6c8b9fcb31b57cb2093f75dc8e28156375d2f9292",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "is_main": true,
+      "witness_coverage": "required",
+      "nonvacuous_witness": "EFXFourAgents.conjecture_e_holds_m_le_n_add_2_nonvacuous"
+    },
+    {
+      "claim_id": "C7",
+      "informal_statement": "If `n` agents with nonnegative additive valuations admit pairwise distinct favourite items `f(1), ..., f(n)`, adding `f(i)` to agent `i`'s bundle in any EFX0 partition of the remaining `m - n` items yields a complete EFX0 allocation of all `m` items.",
+      "lean_theorem": "EFXFourAgents.distinct_favourites_efx0_reduction",
+      "lean_statement_sha256": "4b1c04fdd7e487691fc29cbc61531c80d4c64273c6670da0f2fa07bc5fecd439",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "is_main": false,
+      "witness_coverage": "required",
+      "nonvacuous_witness": "EFXFourAgents.distinct_favourites_efx0_reduction_nonvacuous"
+    },
+    {
+      "claim_id": "C8",
+      "informal_statement": "If every smaller item count `m' < m` admits a complete EFX0 allocation for all nonnegative additive `n`-agent profiles (`n ≥ 1`) and the favourite sets `favSet v i` satisfy Hall's marriage condition (`|S| ≤ |⋃_{i ∈ S} F_i|` for all `S`), then `v` admits a complete EFX0 allocation (equivalently, any minimum-item counterexample fails Hall's condition).",
+      "lean_theorem": "EFXFourAgents.hall_favourites_implies_efx0_from_smaller",
+      "lean_statement_sha256": "b7f709f0a8825a0c69b50fe4e8fc7736d5a625a3655176a2d3177bb22c89ad13",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "is_main": false,
+      "witness_coverage": "required",
+      "nonvacuous_witness": "EFXFourAgents.hall_favourites_implies_efx0_from_smaller_nonvacuous"
+    },
+    {
+      "claim_id": "C9",
+      "informal_statement": "Under restricted additive valuations, if a partial EFX0 split leaves exactly one item `g` unallocated, no agent other than `i` wants `g`, and no other agent values `i`'s bundle above its own, then giving `g` to `i` yields a complete EFX0 allocation leaving nobody worse off.",
+      "lean_theorem": "EFXFourAgents.single_wanter_unenvied_extension",
+      "lean_statement_sha256": "55d88cfb88416efc089b2d26d480c3c00d76ebcae3ab3fbcf4d3f528383bad00",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "is_main": false,
+      "witness_coverage": "required",
+      "nonvacuous_witness": "EFXFourAgents.single_wanter_unenvied_extension_nonvacuous"
+    },
+    {
+      "claim_id": "C10",
+      "informal_statement": "For every nonnegative additive profile `v`, there exists `ε > 0` such that `v'(i, g) = v(i, g) + ε · 2^g` is strictly positive and non-degenerate (no two distinct bundles have equal value for any agent) while transferring EFX0 and unenvied-pool status back to `v`.",
+      "lean_theorem": "EFXFourAgents.nondegenerate_perturbation_preserves_efx0_and_unenvied",
+      "lean_statement_sha256": "05bfd1e1b127da8acc16c8b45cfe2318127ad33848d5dfcd59375c2d0d25a894",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "is_main": false,
+      "witness_coverage": "required",
+      "nonvacuous_witness": "EFXFourAgents.nondegenerate_perturbation_preserves_efx0_and_unenvied_nonvacuous"
+    }
+  ],
+  "domain_model_checks": [
+    {
+      "decl": "EFXFourAgents.ParetoExtends",
+      "discipline": "econ-finance",
+      "canonical_reference": "The informal claim ledger, 18",
+      "restrictions": [
+        "additive"
+      ],
+      "stated_in": [
+        "definition",
+        "theorem",
+        "README.md",
+        "abstract"
+      ],
+      "fidelity": "exact",
+      "notes": "Every agent compares their own two sums weakly. Y must be disjoint, exhaustive and EFX0. No efficiency test, strict gain or bundle inclusion is required. Starting feasibility and fairness are supplied separately."
+    },
+    {
+      "decl": "EFXFourAgents.bundleVal",
+      "discipline": "econ-finance",
+      "canonical_reference": "The informal claim ledger, 17–22",
+      "restrictions": [
+        "additive"
+      ],
+      "stated_in": [
+        "definition",
+        "theorem",
+        "README.md",
+        "abstract"
+      ],
+      "fidelity": "exact",
+      "notes": "Finite subset sums count each indivisible good once and normalize the empty bundle to zero. There are no complementarities, budgets or weights beyond the given real entries. Signs are controlled by separate hypotheses."
+    },
+    {
+      "decl": "EFXFourAgents.IsEFX0",
+      "discipline": "econ-finance",
+      "canonical_reference": "The informal claim ledger",
+      "restrictions": [
+        "additive"
+      ],
+      "stated_in": [
+        "definition",
+        "theorem",
+        "README.md",
+        "abstract"
+      ],
+      "fidelity": "exact",
+      "notes": "For every ordered distinct pair the observer evaluates both bundles and tests each deletion from the other, including a worthless good. Self comparisons would be redundant on the nonnegative domain."
+    },
+    {
+      "decl": "EFXFourAgents.IsCompleteAlloc",
+      "discipline": "econ-finance",
+      "canonical_reference": "The informal claim ledger, 18",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "Pairwise disjointness and empty complement give exactly one owner per good. Empty individual bundles are legal. With no agents completeness requires no goods."
+    },
+    {
+      "decl": "EFXFourAgents.pool",
+      "discipline": "econ-finance",
+      "canonical_reference": "The informal claim ledger, 16–17",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "The complement of the union over every agent gives precisely the omitted goods, even before testing disjointness. With zero agents the pool is the whole ground set."
+    },
+    {
+      "decl": "EFXFourAgents.IsPartialAlloc",
+      "discipline": "econ-finance",
+      "canonical_reference": "The informal claim ledger, 17–18",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "Disjointness for distinct agents prevents double assignment. Neither a nonempty pool nor a nonempty bundle is required."
+    },
+    {
+      "decl": "EFXFourAgents.IsUnenviedPool",
+      "discipline": "econ-finance",
+      "canonical_reference": "The informal claim ledger, 16–17, 22",
+      "restrictions": [
+        "additive"
+      ],
+      "stated_in": [
+        "definition",
+        "theorem",
+        "README.md",
+        "abstract"
+      ],
+      "fidelity": "exact",
+      "notes": "Each individual leftover good is bounded by the observer’s own sum. This is the itemwise convention identified in README.md under supporting reductions. With several goods their total can exceed the bound."
+    },
+    {
+      "decl": "EFXFourAgents.b7Start",
+      "discipline": "econ-finance",
+      "canonical_reference": "The informal claim ledger",
+      "restrictions": [
+        "4-agent"
+      ],
+      "stated_in": [
+        "definition",
+        "theorem",
+        "README.md",
+        "abstract"
+      ],
+      "fidelity": "exact",
+      "notes": "The four bundles {b}, {f}, {c,g}, {a,d} cover six different indices and omit e alone. Reusing this map in C3 changes utilities through the profile only."
+    },
+    {
+      "decl": "EFXFourAgents.b7Wanted",
+      "discipline": "econ-finance",
+      "canonical_reference": "The informal claim ledger",
+      "restrictions": [
+        "4-agent"
+      ],
+      "stated_in": [
+        "definition",
+        "theorem",
+        "README.md",
+        "abstract"
+      ],
+      "fidelity": "exact",
+      "notes": "The four rows are {b,d,e}, {c,e,f}, {a,b,c,g}, {a,d,f}. Wants overlap and their union covers the original seven goods."
+    },
+    {
+      "decl": "EFXFourAgents.b7Price",
+      "discipline": "econ-finance",
+      "canonical_reference": "The informal claim ledger",
+      "restrictions": [
+        "7-item"
+      ],
+      "stated_in": [
+        "definition",
+        "theorem",
+        "README.md",
+        "abstract"
+      ],
+      "fidelity": "exact",
+      "notes": "The index order a through g gives 3, 10, 5, 5, 9, 12, 1. All prices are positive and the c,d tie remains. They are common singleton values for interested agents."
+    },
+    {
+      "decl": "EFXFourAgents.b7Val",
+      "discipline": "econ-finance",
+      "canonical_reference": "The informal claim ledger",
+      "restrictions": [
+        "restricted additive"
+      ],
+      "stated_in": [
+        "definition",
+        "theorem",
+        "README.md",
+        "abstract"
+      ],
+      "fidelity": "exact",
+      "notes": "Wanted entries take the full shared price and every other entry is zero. Starting utilities in index order are 10, 12, 6, 8."
+    },
+    {
+      "decl": "EFXFourAgents.IsRestrictedVal",
+      "discipline": "econ-finance",
+      "canonical_reference": "The informal claim ledger, 16, 21",
+      "restrictions": [
+        "restricted additive"
+      ],
+      "stated_in": [
+        "definition",
+        "theorem",
+        "README.md",
+        "abstract"
+      ],
+      "fidelity": "exact",
+      "notes": "Given positive prices and wants, each entry is exactly the shared price or zero according to membership. Even unwanted goods have positive prices. No universal demand requirement is imposed. This matters in C4 and C9."
+    },
+    {
+      "decl": "EFXFourAgents.ParetoExtendsPlus",
+      "discipline": "econ-finance",
+      "canonical_reference": "The informal claim ledger",
+      "restrictions": [
+        "additive"
+      ],
+      "stated_in": [
+        "definition",
+        "theorem",
+        "README.md",
+        "abstract"
+      ],
+      "fidelity": "exact",
+      "notes": "The same completeness and agentwise weak floors as ParetoExtends accompany EFX+ on the output. C2 quantifies this output separately from the complete EFX0 witness."
+    },
+    {
+      "decl": "EFXFourAgents.IsEFXPlus",
+      "discipline": "econ-finance",
+      "canonical_reference": "The informal claim ledger",
+      "restrictions": [
+        "additive"
+      ],
+      "stated_in": [
+        "definition",
+        "theorem",
+        "README.md",
+        "abstract"
+      ],
+      "fidelity": "exact",
+      "notes": "The strict sign guard uses the observer’s singleton value, which equals the marginal value here. The comparison itself stays weak. Observers with a zero row impose no tests."
+    },
+    {
+      "decl": "EFXFourAgents.b7PosVal",
+      "discipline": "econ-finance",
+      "canonical_reference": "The informal claim ledger",
+      "restrictions": [
+        "strictly positive"
+      ],
+      "stated_in": [
+        "definition",
+        "theorem",
+        "README.md",
+        "project.description"
+      ],
+      "fidelity": "exact",
+      "notes": "Wanted entries become 100 times the price and unwanted entries become 1. Two levels occur per good across agents. Unequal positive values for the same good exclude the restricted class."
+    },
+    {
+      "decl": "EFXFourAgents.b7PaddedStart",
+      "discipline": "econ-finance",
+      "canonical_reference": "The informal claim ledger",
+      "restrictions": [
+        "4-agent"
+      ],
+      "stated_in": [
+        "definition",
+        "theorem",
+        "README.md",
+        "abstract"
+      ],
+      "fidelity": "exact",
+      "notes": "All indices from 7 through 6 + k go to agent 2, along with c and g. The other bundles stay fixed. Only e remains. The extra EFX0 deletion tests hold even against the whole old bundle of agent 2."
+    },
+    {
+      "decl": "EFXFourAgents.b7PaddedWanted",
+      "discipline": "econ-finance",
+      "canonical_reference": "The informal claim ledger",
+      "restrictions": [
+        "unwanted"
+      ],
+      "stated_in": [
+        "definition",
+        "theorem",
+        "README.md",
+        "abstract"
+      ],
+      "fidelity": "exact",
+      "notes": "Injectively reusing the natural indices of the original wanted sets excludes every new item. There is no wraparound or extra wanter."
+    },
+    {
+      "decl": "EFXFourAgents.b7PaddedPrice",
+      "discipline": "econ-finance",
+      "canonical_reference": "The informal claim ledger, 16",
+      "restrictions": [
+        "restricted additive"
+      ],
+      "stated_in": [
+        "definition",
+        "theorem",
+        "README.md",
+        "abstract"
+      ],
+      "fidelity": "exact",
+      "notes": "Indices below seven retain their old price. All k new prices equal 1, satisfying strict price positivity even though nobody wants those goods."
+    },
+    {
+      "decl": "EFXFourAgents.b7PaddedVal",
+      "discipline": "econ-finance",
+      "canonical_reference": "The informal claim ledger",
+      "restrictions": [
+        "restricted additive"
+      ],
+      "stated_in": [
+        "definition",
+        "theorem",
+        "README.md",
+        "abstract"
+      ],
+      "fidelity": "exact",
+      "notes": "Membership selects the padded price. All new columns are zero for all four agents. At k = 0 the profile is B7. This family allows goods with no interested agent."
+    },
+    {
+      "decl": "EFXFourAgents.IsNonnegVal",
+      "discipline": "econ-finance",
+      "canonical_reference": "The informal claim ledger, 22",
+      "restrictions": [
+        "nonnegative additive valuations with ties and zeros allowed"
+      ],
+      "stated_in": [
+        "definition",
+        "theorem",
+        "README.md",
+        "abstract"
+      ],
+      "fidelity": "exact",
+      "notes": "Pointwise weak nonnegativity is exactly monotonicity for additive utilities. Ties and zeros survive, including an entirely zero matrix. Empty index products satisfy the predicate."
+    },
+    {
+      "decl": "EFXFourAgents.favSet",
+      "discipline": "econ-finance",
+      "canonical_reference": "The informal claim ledger",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "Universal weak comparison with every singleton retains all maximizers, including every good on a constant row. No tie breaker, strict positivity or matching is built in."
+    }
+  ],
+  "shipped_source_files": 7
+}

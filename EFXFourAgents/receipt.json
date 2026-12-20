@@ -1,0 +1,1582 @@
+{
+  "status": "PASS",
+  "verify_file": "EFXFourAgents/Verify.lean",
+  "print_axioms_statements": 113,
+  "kernel_bound": true,
+  "spec_footguns": [],
+  "fidelity": {
+    "ok": true,
+    "file": "fidelity.json",
+    "schema_version": 2,
+    "strict": true,
+    "kernel_bound": true,
+    "total_claims": 10,
+    "exact_lean_claims": 10,
+    "lean_coverage_pct": 100.0,
+    "counts_by_fidelity": {
+      "exact": 10,
+      "weaker": 0,
+      "different": 0,
+      "unformalized": 0
+    },
+    "errors": []
+  },
+  "target": "EFXFourAgents",
+  "spec_file": "Challenge.lean",
+  "sanity_file": "EFXFourAgents/Sanity.lean",
+  "source_files": 7,
+  "sources_sha256": "ec24ae95823070040ffaefb69b5b386ec23930cb536be9d2fa3b72aec27e8d38",
+  "per_file_sha256": {
+    "EFXFourAgents.lean": "2cfbf6e59f637c445fe12ae488bf09b76d82aafab28393a623f80c0feb424892",
+    "EFXFourAgents/B7Counterexample.lean": "a6571d2808e408d671e34cef84863233f6e5625702961819659b52d45cec9539",
+    "EFXFourAgents/Defs.lean": "afe28f966d782483a8587154d9e871a946872faec8909a4ae5b80c1f36af3d51",
+    "EFXFourAgents/ParetoCompletion.lean": "08f3612182cda59269ea7441f9e95d83156fdec8c89c16691d3a702e158cd9a8",
+    "EFXFourAgents/Sanity.lean": "ec0e418ab8212af239077b1626b1f10ad90c97cef3c66dd2621563bd82e4be9f",
+    "EFXFourAgents/StructuralLemmas.lean": "83b49f089c4de0a7c8c905b4ad5d8b50be701b2cb24b51de18cdb0a2ac7e4b5e",
+    "EFXFourAgents/Verify.lean": "ae3d0cd49e4d8e73a504d5813f263b4c5ccb71cb70f02b12fb99d36e00b19c54"
+  },
+  "inputs_sha256": {
+    "EFXFourAgents/Verify.lean": "ae3d0cd49e4d8e73a504d5813f263b4c5ccb71cb70f02b12fb99d36e00b19c54",
+    "EFXFourAgents.lean": "2cfbf6e59f637c445fe12ae488bf09b76d82aafab28393a623f80c0feb424892",
+    "EFXFourAgents/B7Counterexample.lean": "a6571d2808e408d671e34cef84863233f6e5625702961819659b52d45cec9539",
+    "EFXFourAgents/Defs.lean": "afe28f966d782483a8587154d9e871a946872faec8909a4ae5b80c1f36af3d51",
+    "EFXFourAgents/ParetoCompletion.lean": "08f3612182cda59269ea7441f9e95d83156fdec8c89c16691d3a702e158cd9a8",
+    "EFXFourAgents/Sanity.lean": "ec0e418ab8212af239077b1626b1f10ad90c97cef3c66dd2621563bd82e4be9f",
+    "EFXFourAgents/StructuralLemmas.lean": "83b49f089c4de0a7c8c905b4ad5d8b50be701b2cb24b51de18cdb0a2ac7e4b5e",
+    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
+    "lake-manifest.json": "745f7acde2ca36c64dc7e78ebd5e3d3ef1bb1290a262ca120d1c161305f9daa7"
+  },
+  "per_file_code_signatures": {
+    "EFXFourAgents.lean": {
+      "code_sha256": "7b35baba01a3c4d272c7854bf256af751b884a854eced1d7e8a5ab170e872590",
+      "code_lines": 6,
+      "doc_slots": [
+        [
+          6,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "EFXFourAgents/B7Counterexample.lean": {
+      "code_sha256": "4536a501811cd38e72a3ed0ab6ea2eaa9f65d814c4b7c5f07da175d481fceac8",
+      "code_lines": 708,
+      "doc_slots": [
+        [
+          3,
+          false,
+          "mod_doc"
+        ],
+        [
+          6,
+          false,
+          "mod_doc"
+        ],
+        [
+          84,
+          false,
+          "mod_doc"
+        ],
+        [
+          84,
+          false,
+          "decl_doc"
+        ],
+        [
+          275,
+          false,
+          "mod_doc"
+        ],
+        [
+          275,
+          false,
+          "decl_doc"
+        ],
+        [
+          303,
+          false,
+          "mod_doc"
+        ],
+        [
+          303,
+          false,
+          "decl_doc"
+        ],
+        [
+          516,
+          false,
+          "mod_doc"
+        ],
+        [
+          566,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "EFXFourAgents/Defs.lean": {
+      "code_sha256": "44eb6d6fa9d65e48e7d6d0dc85329bc74fae2e21a6020d0453e46e7aa7c13bcb",
+      "code_lines": 66,
+      "doc_slots": [
+        [
+          7,
+          false,
+          "mod_doc"
+        ],
+        [
+          10,
+          false,
+          "mod_doc"
+        ],
+        [
+          10,
+          false,
+          "decl_doc"
+        ],
+        [
+          12,
+          false,
+          "decl_doc"
+        ],
+        [
+          15,
+          false,
+          "decl_doc"
+        ],
+        [
+          17,
+          false,
+          "decl_doc"
+        ],
+        [
+          19,
+          false,
+          "decl_doc"
+        ],
+        [
+          21,
+          false,
+          "decl_doc"
+        ],
+        [
+          23,
+          false,
+          "decl_doc"
+        ],
+        [
+          25,
+          false,
+          "decl_doc"
+        ],
+        [
+          27,
+          false,
+          "decl_doc"
+        ],
+        [
+          29,
+          false,
+          "decl_doc"
+        ],
+        [
+          32,
+          false,
+          "decl_doc"
+        ],
+        [
+          35,
+          false,
+          "decl_doc"
+        ],
+        [
+          37,
+          false,
+          "mod_doc"
+        ],
+        [
+          37,
+          false,
+          "decl_doc"
+        ],
+        [
+          39,
+          false,
+          "decl_doc"
+        ],
+        [
+          44,
+          false,
+          "decl_doc"
+        ],
+        [
+          46,
+          false,
+          "decl_doc"
+        ],
+        [
+          48,
+          false,
+          "decl_doc"
+        ],
+        [
+          53,
+          false,
+          "decl_doc"
+        ],
+        [
+          55,
+          false,
+          "decl_doc"
+        ],
+        [
+          57,
+          false,
+          "decl_doc"
+        ],
+        [
+          59,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "EFXFourAgents/ParetoCompletion.lean": {
+      "code_sha256": "1ce89d314cc7490275ae33a8327de4c161b92de1e745c3de03649a094c050042",
+      "code_lines": 812,
+      "doc_slots": [
+        [
+          3,
+          false,
+          "mod_doc"
+        ],
+        [
+          6,
+          false,
+          "mod_doc"
+        ],
+        [
+          6,
+          false,
+          "decl_doc"
+        ],
+        [
+          8,
+          false,
+          "decl_doc"
+        ],
+        [
+          10,
+          false,
+          "decl_doc"
+        ],
+        [
+          24,
+          false,
+          "decl_doc"
+        ],
+        [
+          47,
+          false,
+          "mod_doc"
+        ],
+        [
+          47,
+          false,
+          "decl_doc"
+        ],
+        [
+          59,
+          false,
+          "decl_doc"
+        ],
+        [
+          154,
+          false,
+          "mod_doc"
+        ],
+        [
+          154,
+          false,
+          "decl_doc"
+        ],
+        [
+          241,
+          false,
+          "mod_doc"
+        ],
+        [
+          241,
+          false,
+          "decl_doc"
+        ],
+        [
+          450,
+          false,
+          "mod_doc"
+        ],
+        [
+          450,
+          false,
+          "decl_doc"
+        ],
+        [
+          528,
+          false,
+          "mod_doc"
+        ],
+        [
+          608,
+          false,
+          "mod_doc"
+        ],
+        [
+          777,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "EFXFourAgents/Sanity.lean": {
+      "code_sha256": "5bcd2af7de99b4d12eaf7f42962badd681359478a4cb79958e56806c34a23c93",
+      "code_lines": 222,
+      "doc_slots": [
+        [
+          6,
+          false,
+          "mod_doc"
+        ],
+        [
+          8,
+          false,
+          "mod_doc"
+        ],
+        [
+          152,
+          false,
+          "mod_doc"
+        ],
+        [
+          152,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "EFXFourAgents/StructuralLemmas.lean": {
+      "code_sha256": "2426f1f7cf92dd53a99df7bbcd52ad155b3b13904f450b630c267c883a18c0b9",
+      "code_lines": 399,
+      "doc_slots": [
+        [
+          3,
+          false,
+          "mod_doc"
+        ],
+        [
+          6,
+          false,
+          "mod_doc"
+        ],
+        [
+          6,
+          false,
+          "decl_doc"
+        ],
+        [
+          99,
+          false,
+          "mod_doc"
+        ],
+        [
+          99,
+          false,
+          "decl_doc"
+        ],
+        [
+          172,
+          false,
+          "mod_doc"
+        ],
+        [
+          172,
+          false,
+          "decl_doc"
+        ],
+        [
+          242,
+          false,
+          "mod_doc"
+        ],
+        [
+          305,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "EFXFourAgents/Verify.lean": {
+      "code_sha256": "995bf70ca30c8d5246121b5c9878937a6a57dc4d18041c2af13de809ce6ba1da",
+      "code_lines": 115,
+      "doc_slots": [],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    }
+  },
+  "config_sha256": {
+    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
+    "lake-manifest.json": "745f7acde2ca36c64dc7e78ebd5e3d3ef1bb1290a262ca120d1c161305f9daa7",
+    "lakefile.toml": "e330238d74c342a80388ea8b43982013e1afcd1b69d12d0dc4c14c1390853301"
+  },
+  "allow_native_decide": false,
+  "audit": {
+    "ok": true
+  },
+  "sanity": {
+    "ok": true,
+    "file": "Sanity.lean",
+    "spec_file": "Challenge.lean",
+    "theorems": [
+      "EFXFourAgents.sanity_IsEFX0_pos",
+      "EFXFourAgents.sanity_b7PaddedPrice_neg",
+      "EFXFourAgents.sanity_b7PaddedVal_neg",
+      "EFXFourAgents.sanity_b7Start_pos",
+      "EFXFourAgents.sanity_b7PaddedWanted_neg",
+      "EFXFourAgents.sanity_b7PaddedWanted_pos",
+      "EFXFourAgents.sanity_pool_pos",
+      "EFXFourAgents.sanity_b7PosVal_neg",
+      "EFXFourAgents.hall_favourites_implies_efx0_from_smaller_nonvacuous",
+      "EFXFourAgents.sanity_IsUnenviedPool_neg",
+      "EFXFourAgents.sanity_IsPartialAlloc_neg",
+      "EFXFourAgents.sanity_IsCompleteAlloc_neg",
+      "EFXFourAgents.sanity_ParetoExtendsPlus_pos",
+      "EFXFourAgents.sanity_IsRestrictedVal_neg",
+      "EFXFourAgents.sanity_IsEFX0_neg",
+      "EFXFourAgents.sanity_b7PaddedStart_pos",
+      "EFXFourAgents.distinct_favourites_efx0_reduction_nonvacuous",
+      "EFXFourAgents.single_wanter_unenvied_extension_nonvacuous",
+      "EFXFourAgents.sanity_b7Start_neg",
+      "EFXFourAgents.sanity_b7Val_neg",
+      "EFXFourAgents.sanity_b7Wanted_pos",
+      "EFXFourAgents.sanity_bundleVal_pos",
+      "EFXFourAgents.sanity_b7PosVal_pos",
+      "EFXFourAgents.sanity_IsRestrictedVal_pos",
+      "EFXFourAgents.sanity_b7Price_neg",
+      "EFXFourAgents.sanity_pool_neg",
+      "EFXFourAgents.sanity_ParetoExtendsPlus_neg",
+      "EFXFourAgents.envied_pool_reduction_nonvacuous",
+      "EFXFourAgents.sanity_ParetoExtends_neg",
+      "EFXFourAgents.sanity_favSet_neg",
+      "EFXFourAgents.sanity_bundleVal_neg",
+      "EFXFourAgents.sanity_b7Price_pos",
+      "EFXFourAgents.sanity_b7PaddedPrice_pos",
+      "EFXFourAgents.sanity_b7PaddedVal_pos",
+      "EFXFourAgents.sanity_IsNonnegVal_neg",
+      "EFXFourAgents.sanity_IsCompleteAlloc_pos",
+      "EFXFourAgents.sanity_ParetoExtends_pos",
+      "EFXFourAgents.conjecture_e_holds_m_le_n_add_2_nonvacuous",
+      "EFXFourAgents.sanity_IsEFXPlus_neg",
+      "EFXFourAgents.sanity_IsPartialAlloc_pos",
+      "EFXFourAgents.sanity_IsUnenviedPool_pos",
+      "EFXFourAgents.sanity_b7Wanted_neg",
+      "EFXFourAgents.sanity_IsNonnegVal_pos",
+      "EFXFourAgents.sanity_IsEFXPlus_pos",
+      "EFXFourAgents.sanity_b7Val_pos",
+      "EFXFourAgents.nondegenerate_perturbation_preserves_efx0_and_unenvied_nonvacuous",
+      "EFXFourAgents.conjecture_e_fails_all_m_ge_7_nonvacuous",
+      "EFXFourAgents.sanity_favSet_pos",
+      "EFXFourAgents.sanity_b7PaddedStart_neg"
+    ],
+    "nonvacuous_witnesses": 6,
+    "positive_tests": 22,
+    "negative_tests": 21,
+    "errors": []
+  },
+  "declarations_verified": 113,
+  "axioms_stdout_sha256": "13e7387dc59ebb780c36208b7de00f65a775d5d8ac7db93143d0620da913b172",
+  "kernel_audit": {
+    "ok": true,
+    "theorem_types": {
+      "EFXFourAgents.Envies": "{n m : Nat} → (Fin n → Fin m → Real) → (Fin n → Finset (Fin m)) → Fin n → Fin n → Prop",
+      "EFXFourAgents.IsCompleteAlloc": "{n m : Nat} → (Fin n → Finset (Fin m)) → Prop",
+      "EFXFourAgents.IsEFX0": "{n m : Nat} → (Fin n → Fin m → Real) → (Fin n → Finset (Fin m)) → Prop",
+      "EFXFourAgents.IsEFXPlus": "{n m : Nat} → (Fin n → Fin m → Real) → (Fin n → Finset (Fin m)) → Prop",
+      "EFXFourAgents.IsEnvySource": "{n m : Nat} → (Fin n → Fin m → Real) → (Fin n → Finset (Fin m)) → Fin n → Prop",
+      "EFXFourAgents.IsEnvyWalk": "{n m : Nat} → (Fin n → Fin m → Real) → (Fin n → Finset (Fin m)) → List (Fin n) → Prop",
+      "EFXFourAgents.IsNonnegVal": "{n m : Nat} → (Fin n → Fin m → Real) → Prop",
+      "EFXFourAgents.IsPartialAlloc": "{n m : Nat} → (Fin n → Finset (Fin m)) → Prop",
+      "EFXFourAgents.IsRestrictedVal": "{n m : Nat} → (Fin n → Fin m → Real) → (Fin m → Real) → (Fin n → Finset (Fin m)) → Prop",
+      "EFXFourAgents.IsUnenviedPool": "{n m : Nat} → (Fin n → Fin m → Real) → (Fin n → Finset (Fin m)) → Prop",
+      "EFXFourAgents.ParetoExtends": "{n m : Nat} → (Fin n → Fin m → Real) → (Fin n → Finset (Fin m)) → (Fin n → Finset (Fin m)) → Prop",
+      "EFXFourAgents.ParetoExtendsPlus": "{n m : Nat} → (Fin n → Fin m → Real) → (Fin n → Finset (Fin m)) → (Fin n → Finset (Fin m)) → Prop",
+      "EFXFourAgents.ProgressLt": "{n m : Nat} → (Fin n → Fin m → Real) → (Fin n → Finset (Fin m)) → (Fin n → Finset (Fin m)) → Prop",
+      "EFXFourAgents.b7PaddedPrice": "(k : Nat) → Fin (instHAdd.hAdd 7 k) → Real",
+      "EFXFourAgents.b7PaddedStart": "(k : Nat) → Fin 4 → Finset (Fin (instHAdd.hAdd 7 k))",
+      "EFXFourAgents.b7PaddedVal": "(k : Nat) → Fin 4 → Fin (instHAdd.hAdd 7 k) → Real",
+      "EFXFourAgents.b7PaddedVal_emb": "∀ (k : Nat) (i : Fin 4) (g : Fin 7), Eq (EFXFourAgents.b7PaddedVal k i ⟨g.val, ⋯⟩) (EFXFourAgents.b7Val i g)",
+      "EFXFourAgents.b7PaddedVal_ge7": "∀ (k : Nat) (i : Fin 4) (g : Fin (instHAdd.hAdd 7 k)), instLENat.le 7 g.val → Eq (EFXFourAgents.b7PaddedVal k i g) 0",
+      "EFXFourAgents.b7PaddedWanted": "(k : Nat) → Fin 4 → Finset (Fin (instHAdd.hAdd 7 k))",
+      "EFXFourAgents.b7Padded_bundleVal_restrict": "∀ (k : Nat) (i : Fin 4) (S : Finset (Fin (instHAdd.hAdd 7 k))),   Eq (EFXFourAgents.bundleVal (EFXFourAgents.b7PaddedVal k) i S)     (EFXFourAgents.bundleVal EFXFourAgents.b7Val i       (Finset.filter (fun g => SetLike.instMembership.mem S ⟨g.val, ⋯⟩) Finset.univ))",
+      "EFXFourAgents.b7PosVal": "Fin 4 → Fin 7 → Real",
+      "EFXFourAgents.b7PosVal_nonneg": "EFXFourAgents.IsNonnegVal EFXFourAgents.b7PosVal",
+      "EFXFourAgents.b7PosVal_pos": "∀ (i : Fin 4) (g : Fin 7), Real.instLT.lt 0 (EFXFourAgents.b7PosVal i g)",
+      "EFXFourAgents.b7PosVal_start_isEFX0_and_unenvied": "And (EFXFourAgents.IsEFX0 EFXFourAgents.b7PosVal EFXFourAgents.b7Start)   (EFXFourAgents.IsUnenviedPool EFXFourAgents.b7PosVal EFXFourAgents.b7Start)",
+      "EFXFourAgents.b7PosVal_start_vals": "And (Eq (EFXFourAgents.bundleVal EFXFourAgents.b7PosVal 0 (EFXFourAgents.b7Start 0)) 1000)   (And (Eq (EFXFourAgents.bundleVal EFXFourAgents.b7PosVal 1 (EFXFourAgents.b7Start 1)) 1200)     (And (Eq (EFXFourAgents.bundleVal EFXFourAgents.b7PosVal 2 (EFXFourAgents.b7Start 2)) 600)       (Eq (EFXFourAgents.bundleVal EFXFourAgents.b7PosVal 3 (EFXFourAgents.b7Start 3)) 800)))",
+      "EFXFourAgents.b7Price": "Fin 7 → Real",
+      "EFXFourAgents.b7Start": "Fin 4 → Finset (Fin 7)",
+      "EFXFourAgents.b7Start_isEFX0_and_unenvied": "And (EFXFourAgents.IsEFX0 EFXFourAgents.b7Val EFXFourAgents.b7Start)   (EFXFourAgents.IsUnenviedPool EFXFourAgents.b7Val EFXFourAgents.b7Start)",
+      "EFXFourAgents.b7Start_isPartial_and_pool": "And (EFXFourAgents.IsPartialAlloc EFXFourAgents.b7Start)   (Eq (EFXFourAgents.pool EFXFourAgents.b7Start) (Finset.instSingleton.singleton 4))",
+      "EFXFourAgents.b7Val": "Fin 4 → Fin 7 → Real",
+      "EFXFourAgents.b7Val_bundleVal_le_filter": "∀ (i : Fin 4) (S : Finset (Fin 7)),   Eq (EFXFourAgents.bundleVal EFXFourAgents.b7Val i S)     ((Finset.instInter.inter S (EFXFourAgents.b7Wanted i)).sum fun g => EFXFourAgents.b7Price g)",
+      "EFXFourAgents.b7Val_nonneg": "EFXFourAgents.IsNonnegVal EFXFourAgents.b7Val",
+      "EFXFourAgents.b7Val_start_vals": "And (Eq (EFXFourAgents.bundleVal EFXFourAgents.b7Val 0 (EFXFourAgents.b7Start 0)) 10)   (And (Eq (EFXFourAgents.bundleVal EFXFourAgents.b7Val 1 (EFXFourAgents.b7Start 1)) 12)     (And (Eq (EFXFourAgents.bundleVal EFXFourAgents.b7Val 2 (EFXFourAgents.b7Start 2)) 6)       (Eq (EFXFourAgents.bundleVal EFXFourAgents.b7Val 3 (EFXFourAgents.b7Start 3)) 8)))",
+      "EFXFourAgents.b7Wanted": "Fin 4 → Finset (Fin 7)",
+      "EFXFourAgents.b7_has_complete_efx0_and_efxplus_extension": "And (Exists fun Y => And (EFXFourAgents.IsCompleteAlloc Y) (EFXFourAgents.IsEFX0 EFXFourAgents.b7Val Y))   (Exists fun Y => EFXFourAgents.ParetoExtendsPlus EFXFourAgents.b7Val EFXFourAgents.b7Start Y)",
+      "EFXFourAgents.b7_refutes_conjecture_e": "And (EFXFourAgents.IsRestrictedVal EFXFourAgents.b7Val EFXFourAgents.b7Price EFXFourAgents.b7Wanted)   (And (EFXFourAgents.IsPartialAlloc EFXFourAgents.b7Start)     (And (Eq (EFXFourAgents.pool EFXFourAgents.b7Start) (Finset.instSingleton.singleton 4))       (And (EFXFourAgents.IsEFX0 EFXFourAgents.b7Val EFXFourAgents.b7Start)         (And (EFXFourAgents.IsUnenviedPool EFXFourAgents.b7Val EFXFourAgents.b7Start)           (Not (Exists fun Y => EFXFourAgents.ParetoExtends EFXFourAgents.b7Val EFXFourAgents.b7Start Y))))))",
+      "EFXFourAgents.b7_strictly_positive_refutes_pareto_completion": "And (∀ (i : Fin 4) (g : Fin 7), Real.instLT.lt 0 (EFXFourAgents.b7PosVal i g))   (And (EFXFourAgents.IsPartialAlloc EFXFourAgents.b7Start)     (And (Eq (EFXFourAgents.pool EFXFourAgents.b7Start) (Finset.instSingleton.singleton 4))       (And (EFXFourAgents.IsEFX0 EFXFourAgents.b7PosVal EFXFourAgents.b7Start)         (And (EFXFourAgents.IsUnenviedPool EFXFourAgents.b7PosVal EFXFourAgents.b7Start)           (Not (Exists fun Y => EFXFourAgents.ParetoExtends EFXFourAgents.b7PosVal EFXFourAgents.b7Start Y))))))",
+      "EFXFourAgents.bundleVal": "{n m : Nat} → (Fin n → Fin m → Real) → Fin n → Finset (Fin m) → Real",
+      "EFXFourAgents.bundleVal_mono": "∀ {n m : Nat} {v : Fin n → Fin m → Real},   EFXFourAgents.IsNonnegVal v →     ∀ (i : Fin n) {S T : Finset (Fin m)},       Finset.instPartialOrder.le S T → Real.instLE.le (EFXFourAgents.bundleVal v i S) (EFXFourAgents.bundleVal v i T)",
+      "EFXFourAgents.completeAlloc_exists_owner": "∀ {n m : Nat} {Y : Fin n → Finset (Fin m)},   EFXFourAgents.IsCompleteAlloc Y → ∀ (g : Fin m), Exists fun i => SetLike.instMembership.mem (Y i) g",
+      "EFXFourAgents.conjecture_e_fails_all_m_ge_7": "∀ (k : Nat),   And     (EFXFourAgents.IsRestrictedVal (EFXFourAgents.b7PaddedVal k) (EFXFourAgents.b7PaddedPrice k)       (EFXFourAgents.b7PaddedWanted k))     (And (EFXFourAgents.IsPartialAlloc (EFXFourAgents.b7PaddedStart k))       (And (Eq (EFXFourAgents.pool (EFXFourAgents.b7PaddedStart k)) (Finset.instSingleton.singleton ⟨4, ⋯⟩))         (And (EFXFourAgents.IsEFX0 (EFXFourAgents.b7PaddedVal k) (EFXFourAgents.b7PaddedStart k))           (And (EFXFourAgents.IsUnenviedPool (EFXFourAgents.b7PaddedVal k) (EFXFourAgents.b7PaddedStart k))             (Not               (Exists fun Y =>                 EFXFourAgents.ParetoExtends (EFXFourAgents.b7PaddedVal k) (EFXFourAgents.b7PaddedStart k) Y))))))",
+      "EFXFourAgents.conjecture_e_fails_all_m_ge_7_nonvacuous": "And   (EFXFourAgents.IsRestrictedVal (EFXFourAgents.b7PaddedVal 0) (EFXFourAgents.b7PaddedPrice 0)     (EFXFourAgents.b7PaddedWanted 0))   (Not (Exists fun Y => EFXFourAgents.ParetoExtends (EFXFourAgents.b7PaddedVal 0) (EFXFourAgents.b7PaddedStart 0) Y))",
+      "EFXFourAgents.conjecture_e_holds_m_le_n_add_2": "∀ {n m : Nat},   instLENat.le 2 n →     instLENat.le m (instHAdd.hAdd n 2) →       ∀ (v : Fin n → Fin m → Real),         EFXFourAgents.IsNonnegVal v →           ∀ (X : Fin n → Finset (Fin m)),             EFXFourAgents.IsPartialAlloc X →               EFXFourAgents.IsEFX0 v X → Exists fun Y => EFXFourAgents.ParetoExtends v X Y",
+      "EFXFourAgents.conjecture_e_holds_m_le_n_add_2_nonvacuous": "Exists fun n =>   Exists fun m =>     Exists fun x => Exists fun x => Exists fun v => Exists fun x => Exists fun X => Exists fun x => Exists fun x => True",
+      "EFXFourAgents.distinct_favourites_efx0_reduction": "∀ {n m : Nat} (v : Fin n → Fin m → Real),   EFXFourAgents.IsNonnegVal v →     ∀ (f : Fin n → Fin m),       Function.Injective f →         (∀ (i : Fin n), SetLike.instMembership.mem (EFXFourAgents.favSet v i) (f i)) →           ∀ (B : Fin n → Finset (Fin m)),             EFXFourAgents.IsPartialAlloc B →               EFXFourAgents.IsEFX0 v B →                 Eq (EFXFourAgents.pool B) (Finset.image f Finset.univ) →                   And (EFXFourAgents.IsCompleteAlloc fun i => Finset.instInsert.insert (f i) (B i))                     (EFXFourAgents.IsEFX0 v fun i => Finset.instInsert.insert (f i) (B i))",
+      "EFXFourAgents.distinct_favourites_efx0_reduction_nonvacuous": "Exists fun n =>   Exists fun m =>     Exists fun v =>       Exists fun x =>         Exists fun f =>           Exists fun x => Exists fun x => Exists fun B => Exists fun x => Exists fun x => Exists fun x => True",
+      "EFXFourAgents.envied_pool_reduction": "∀ {n m : Nat} (v : Fin n → Fin m → Real),   EFXFourAgents.IsNonnegVal v →     ∀ (X : Fin n → Finset (Fin m)),       EFXFourAgents.IsPartialAlloc X →         EFXFourAgents.IsEFX0 v X →           Exists fun Y =>             And (EFXFourAgents.IsPartialAlloc Y)               (And (EFXFourAgents.IsEFX0 v Y)                 (And                   (∀ (i : Fin n),                     Real.instLE.le (EFXFourAgents.bundleVal v i (X i)) (EFXFourAgents.bundleVal v i (Y i)))                   (Or (EFXFourAgents.IsCompleteAlloc Y)                     (And (EFXFourAgents.pool Y).Nonempty (EFXFourAgents.IsUnenviedPool v Y)))))",
+      "EFXFourAgents.envied_pool_reduction_nonvacuous": "Exists fun n => Exists fun m => Exists fun v => Exists fun x => Exists fun X => Exists fun x => Exists fun x => True",
+      "EFXFourAgents.envyWalk_adj": "∀ {n m : Nat} {v : Fin n → Fin m → Real} {X : Fin n → Finset (Fin m)} (L : List (Fin n)),   EFXFourAgents.IsEnvyWalk v X L →     ∀ (j : Nat) (hj : instLTNat.lt (instHAdd.hAdd j 1) L.length),       EFXFourAgents.Envies v X (List.instGetElemNatLtLength.getElem L j ⋯)         (List.instGetElemNatLtLength.getElem L (instHAdd.hAdd j 1) hj)",
+      "EFXFourAgents.envy_cycle_or_source_path": "∀ {n m : Nat} (v : Fin n → Fin m → Real) (X : Fin n → Finset (Fin m)) (c : Fin n),   Or     (Exists fun cyc =>       And (instLENat.le 2 cyc.length)         (And cyc.Nodup           (∀ (i : Fin cyc.length),             EFXFourAgents.Envies v X (List.instGetElemNatLtLength.getElem cyc i.val ⋯)               (List.instGetElemNatLtLength.getElem cyc (instHMod.hMod (instHAdd.hAdd i.val 1) cyc.length) ⋯))))     (Exists fun p =>       Exists fun hne =>         And p.Nodup           (And (EFXFourAgents.IsEnvyWalk v X p)             (And (EFXFourAgents.IsEnvySource v X (p.head hne)) (Eq (p.getLast hne) c))))",
+      "EFXFourAgents.envy_cycle_rotation": "∀ {n m : Nat} {v : Fin n → Fin m → Real},   EFXFourAgents.IsNonnegVal v →     ∀ {X : Fin n → Finset (Fin m)},       EFXFourAgents.IsPartialAlloc X →         EFXFourAgents.IsEFX0 v X →           ∀ {cyc : List (Fin n)},             instLENat.le 2 cyc.length →               cyc.Nodup →                 (∀ (i : Fin cyc.length),                     EFXFourAgents.Envies v X (List.instGetElemNatLtLength.getElem cyc i.val ⋯)                       (List.instGetElemNatLtLength.getElem cyc (instHMod.hMod (instHAdd.hAdd i.val 1) cyc.length) ⋯)) →                   Exists fun X' =>                     And (EFXFourAgents.IsPartialAlloc X')                       (And (EFXFourAgents.IsEFX0 v X')                         (And (Eq (EFXFourAgents.pool X') (EFXFourAgents.pool X))                           (And                             (∀ (i : Fin n),                               Real.instLE.le (EFXFourAgents.bundleVal v i (X i)) (EFXFourAgents.bundleVal v i (X' i)))                             (And                               (Real.instLT.lt (Finset.univ.sum fun i => EFXFourAgents.bundleVal v i (X i))                                 (Finset.univ.sum fun i => EFXFourAgents.bundleVal v i (X' i)))                               (EFXFourAgents.IsUnenviedPool v X → EFXFourAgents.IsUnenviedPool v X')))))",
+      "EFXFourAgents.favSet": "{n m : Nat} → (Fin n → Fin m → Real) → Fin n → Finset (Fin m)",
+      "EFXFourAgents.few_items_unenvied_step": "∀ {n m : Nat},   instLENat.le 2 n →     instLENat.le m (instHAdd.hAdd n 2) →       ∀ {v : Fin n → Fin m → Real},         EFXFourAgents.IsNonnegVal v →           ∀ {X : Fin n → Finset (Fin m)},             EFXFourAgents.IsPartialAlloc X →               EFXFourAgents.IsEFX0 v X →                 (EFXFourAgents.pool X).Nonempty →                   EFXFourAgents.IsUnenviedPool v X →                     Exists fun X' =>                       And (EFXFourAgents.IsPartialAlloc X')                         (And (EFXFourAgents.IsEFX0 v X')                           (And (EFXFourAgents.IsUnenviedPool v X')                             (And                               (∀ (i : Fin n),                                 Real.instLE.le (EFXFourAgents.bundleVal v i (X i)) (EFXFourAgents.bundleVal v i (X' i)))                               (EFXFourAgents.ProgressLt v X' X))))",
+      "EFXFourAgents.finset_two_pow_sum_inj": "∀ {m : Nat} {S T : Finset (Fin m)},   Eq (S.sum fun g => instHPow.hPow 2 g.val) (T.sum fun g => instHPow.hPow 2 g.val) → Eq S T",
+      "EFXFourAgents.hall_favourites_implies_efx0_from_smaller": "∀ {n m : Nat},   instLENat.le 1 n →     ∀ (v : Fin n → Fin m → Real),       EFXFourAgents.IsNonnegVal v →         (∀ (S : Finset (Fin n)), instLENat.le S.card (S.biUnion (EFXFourAgents.favSet v)).card) →           (∀ (m' : Nat),               instLTNat.lt m' m →                 ∀ (v' : Fin n → Fin m' → Real),                   EFXFourAgents.IsNonnegVal v' →                     Exists fun X' => And (EFXFourAgents.IsCompleteAlloc X') (EFXFourAgents.IsEFX0 v' X')) →             Exists fun X => And (EFXFourAgents.IsCompleteAlloc X) (EFXFourAgents.IsEFX0 v X)",
+      "EFXFourAgents.hall_favourites_implies_efx0_from_smaller_nonvacuous": "Exists fun n => Exists fun m => Exists fun x => Exists fun v => Exists fun x => Exists fun x => Exists fun x => True",
+      "EFXFourAgents.mem_b7PaddedWanted_emb": "∀ (k : Nat) (i : Fin 4) (g : Fin 7),   Iff (SetLike.instMembership.mem (EFXFourAgents.b7PaddedWanted k i) ⟨g.val, ⋯⟩)     (SetLike.instMembership.mem (EFXFourAgents.b7Wanted i) g)",
+      "EFXFourAgents.nondegenerate_perturbation_preserves_efx0_and_unenvied": "∀ {n m : Nat} (v : Fin n → Fin m → Real),   EFXFourAgents.IsNonnegVal v →     Exists fun ε =>       And (Real.instLT.lt 0 ε)         (have v' := fun i g => instHAdd.hAdd (v i g) (instHMul.hMul ε (instHPow.hPow 2 g.val));         And (∀ (i : Fin n) (g : Fin m), Real.instLT.lt 0 (v' i g))           (And             (∀ (i : Fin n) (S T : Finset (Fin m)),               Ne S T → Ne (EFXFourAgents.bundleVal v' i S) (EFXFourAgents.bundleVal v' i T))             (And (∀ (X : Fin n → Finset (Fin m)), EFXFourAgents.IsEFX0 v' X → EFXFourAgents.IsEFX0 v X)               (∀ (X : Fin n → Finset (Fin m)), EFXFourAgents.IsUnenviedPool v' X → EFXFourAgents.IsUnenviedPool v X))))",
+      "EFXFourAgents.nondegenerate_perturbation_preserves_efx0_and_unenvied_nonvacuous": "Exists fun n => Exists fun m => Exists fun v => Exists fun x => True",
+      "EFXFourAgents.partialAlloc_not_mem_of_mem": "∀ {n m : Nat} {Y : Fin n → Finset (Fin m)},   EFXFourAgents.IsPartialAlloc Y →     ∀ {i j : Fin n},       Ne i j → ∀ {g : Fin m}, SetLike.instMembership.mem (Y i) g → Not (SetLike.instMembership.mem (Y j) g)",
+      "EFXFourAgents.path_shift_move": "∀ {n m : Nat} {v : Fin n → Fin m → Real},   EFXFourAgents.IsNonnegVal v →     ∀ {X : Fin n → Finset (Fin m)},       EFXFourAgents.IsPartialAlloc X →         EFXFourAgents.IsEFX0 v X →           ∀ {p : List (Fin n)} (hne : Ne p List.nil),             p.Nodup →               EFXFourAgents.IsEnvyWalk v X p →                 ∀ {g : Fin m},                   SetLike.instMembership.mem (EFXFourAgents.pool X) g →                     ∀ {Z : Finset (Fin m)},                       Finset.instPartialOrder.le Z (Finset.instInsert.insert g (X (p.head hne))) →                         Real.instLT.lt (EFXFourAgents.bundleVal v (p.getLast hne) (X (p.getLast hne)))                             (EFXFourAgents.bundleVal v (p.getLast hne) Z) →                           (∀ (j : Fin n) (h : Fin m),                               SetLike.instMembership.mem Z h →                                 Real.instLE.le                                   (EFXFourAgents.bundleVal v j                                     (Finset.instSDiff.sdiff Z (Finset.instSingleton.singleton h)))                                   (EFXFourAgents.bundleVal v j (X j))) →                             Exists fun X' =>                               And (EFXFourAgents.IsPartialAlloc X')                                 (And (EFXFourAgents.IsEFX0 v X')                                   (And                                     (Eq (EFXFourAgents.pool X')                                       (Finset.instUnion.union                                         (Finset.instSDiff.sdiff (EFXFourAgents.pool X)                                           (Finset.instSingleton.singleton g))                                         (Finset.instSDiff.sdiff (Finset.instInsert.insert g (X (p.head hne))) Z)))                                     (And                                       (∀ (i : Fin n),                                         Real.instLE.le (EFXFourAgents.bundleVal v i (X i))                                           (EFXFourAgents.bundleVal v i (X' i)))                                       (And                                         (Real.instLT.lt (Finset.univ.sum fun i => EFXFourAgents.bundleVal v i (X i))                                           (Finset.univ.sum fun i => EFXFourAgents.bundleVal v i (X' i)))                                         ((∀ (i : Fin n) (x : Fin m),                                             SetLike.instMembership.mem                                                 (Finset.instSDiff.sdiff (Finset.instInsert.insert g (X (p.head hne))) Z)                                                 x →                                               Real.instLE.le (v i x) (EFXFourAgents.bundleVal v i (X' i))) →                                           EFXFourAgents.IsUnenviedPool v X → EFXFourAgents.IsUnenviedPool v X')))))",
+      "EFXFourAgents.placement_move": "∀ {n m : Nat} {v : Fin n → Fin m → Real},   EFXFourAgents.IsNonnegVal v →     ∀ {X : Fin n → Finset (Fin m)},       EFXFourAgents.IsPartialAlloc X →         EFXFourAgents.IsEFX0 v X →           ∀ {s : Fin n} {g : Fin m},             SetLike.instMembership.mem (EFXFourAgents.pool X) g →               (∀ (j : Fin n),                   Ne j s →                     ∀ (h : Fin m),                       SetLike.instMembership.mem (Finset.instInsert.insert g (X s)) h →                         Real.instLE.le                           (EFXFourAgents.bundleVal v j                             (Finset.instSDiff.sdiff (Finset.instInsert.insert g (X s))                               (Finset.instSingleton.singleton h)))                           (EFXFourAgents.bundleVal v j (X j))) →                 Exists fun X' =>                   And (EFXFourAgents.IsPartialAlloc X')                     (And (EFXFourAgents.IsEFX0 v X')                       (And                         (∀ (i : Fin n),                           Real.instLE.le (EFXFourAgents.bundleVal v i (X i)) (EFXFourAgents.bundleVal v i (X' i)))                         (And (EFXFourAgents.ProgressLt v X' X)                           (EFXFourAgents.IsUnenviedPool v X → EFXFourAgents.IsUnenviedPool v X'))))",
+      "EFXFourAgents.pool": "{n m : Nat} → (Fin n → Finset (Fin m)) → Finset (Fin m)",
+      "EFXFourAgents.progressLt_irrefl": "∀ {n m : Nat} (v : Fin n → Fin m → Real) (X : Fin n → Finset (Fin m)), Not (EFXFourAgents.ProgressLt v X X)",
+      "EFXFourAgents.progressLt_trans": "∀ {n m : Nat} (v : Fin n → Fin m → Real) {A B C : Fin n → Finset (Fin m)},   EFXFourAgents.ProgressLt v A B → EFXFourAgents.ProgressLt v B C → EFXFourAgents.ProgressLt v A C",
+      "EFXFourAgents.progressRank": "{n m : Nat} → (Fin n → Fin m → Real) → (Fin n → Finset (Fin m)) → Nat",
+      "EFXFourAgents.progressRank_lt_of_progressLt": "∀ {n m : Nat} (v : Fin n → Fin m → Real) {X' X : Fin n → Finset (Fin m)},   EFXFourAgents.ProgressLt v X' X → instLTNat.lt (EFXFourAgents.progressRank v X') (EFXFourAgents.progressRank v X)",
+      "EFXFourAgents.sanity_IsCompleteAlloc_neg": "Not (EFXFourAgents.IsCompleteAlloc EFXFourAgents.b7Start)",
+      "EFXFourAgents.sanity_IsCompleteAlloc_pos": "EFXFourAgents.IsCompleteAlloc fun i => Finset.instSingleton.singleton i",
+      "EFXFourAgents.sanity_IsEFX0_neg": "Not   (EFXFourAgents.IsEFX0 EFXFourAgents.b7Val fun i =>     EFXFourAgents.sanity_IsEFX0_neg.match_1 (fun i => Finset (Fin 7)) i       (fun isLt => Finset.instInsert.insert 1 (Finset.instSingleton.singleton 4))       (fun isLt => Finset.instSingleton.singleton 5)       (fun isLt => Finset.instInsert.insert 2 (Finset.instSingleton.singleton 6)) fun isLt =>       Finset.instInsert.insert 0 (Finset.instSingleton.singleton 3))",
+      "EFXFourAgents.sanity_IsEFX0_pos": "EFXFourAgents.IsEFX0 EFXFourAgents.b7Val EFXFourAgents.b7Start",
+      "EFXFourAgents.sanity_IsEFXPlus_neg": "Not   (EFXFourAgents.IsEFXPlus (fun x x_1 => 1) fun i =>     ite (Eq i 0) (Finset.instInsert.insert 0 (Finset.instSingleton.singleton 1))       Finset.instEmptyCollection.emptyCollection)",
+      "EFXFourAgents.sanity_IsEFXPlus_pos": "EFXFourAgents.IsEFXPlus EFXFourAgents.b7Val fun i =>   EFXFourAgents.sanity_IsEFX0_neg.match_1 (fun i => Finset (Fin 7)) i     (fun isLt => Finset.instInsert.insert 1 (Finset.instSingleton.singleton 4))     (fun isLt => Finset.instSingleton.singleton 5)     (fun isLt => Finset.instInsert.insert 2 (Finset.instSingleton.singleton 6)) fun isLt =>     Finset.instInsert.insert 0 (Finset.instSingleton.singleton 3)",
+      "EFXFourAgents.sanity_IsNonnegVal_neg": "Not (EFXFourAgents.IsNonnegVal fun x x_1 => -1)",
+      "EFXFourAgents.sanity_IsNonnegVal_pos": "EFXFourAgents.IsNonnegVal EFXFourAgents.b7Val",
+      "EFXFourAgents.sanity_IsPartialAlloc_neg": "Not (EFXFourAgents.IsPartialAlloc fun x => Finset.instSingleton.singleton 0)",
+      "EFXFourAgents.sanity_IsPartialAlloc_pos": "EFXFourAgents.IsPartialAlloc EFXFourAgents.b7Start",
+      "EFXFourAgents.sanity_IsRestrictedVal_neg": "Not (EFXFourAgents.IsRestrictedVal EFXFourAgents.b7PosVal EFXFourAgents.b7Price EFXFourAgents.b7Wanted)",
+      "EFXFourAgents.sanity_IsRestrictedVal_pos": "EFXFourAgents.IsRestrictedVal EFXFourAgents.b7Val EFXFourAgents.b7Price EFXFourAgents.b7Wanted",
+      "EFXFourAgents.sanity_IsUnenviedPool_neg": "Not (EFXFourAgents.IsUnenviedPool (fun x x_1 => 1) fun x => Finset.instEmptyCollection.emptyCollection)",
+      "EFXFourAgents.sanity_IsUnenviedPool_pos": "EFXFourAgents.IsUnenviedPool EFXFourAgents.b7Val EFXFourAgents.b7Start",
+      "EFXFourAgents.sanity_ParetoExtendsPlus_neg": "Not (EFXFourAgents.ParetoExtendsPlus EFXFourAgents.b7Val EFXFourAgents.b7Start EFXFourAgents.b7Start)",
+      "EFXFourAgents.sanity_ParetoExtendsPlus_pos": "EFXFourAgents.ParetoExtendsPlus EFXFourAgents.b7Val EFXFourAgents.b7Start fun i =>   EFXFourAgents.sanity_IsEFX0_neg.match_1 (fun i => Finset (Fin 7)) i     (fun isLt => Finset.instInsert.insert 1 (Finset.instSingleton.singleton 4))     (fun isLt => Finset.instSingleton.singleton 5)     (fun isLt => Finset.instInsert.insert 2 (Finset.instSingleton.singleton 6)) fun isLt =>     Finset.instInsert.insert 0 (Finset.instSingleton.singleton 3)",
+      "EFXFourAgents.sanity_ParetoExtends_neg": "Not   (EFXFourAgents.ParetoExtends EFXFourAgents.b7Val EFXFourAgents.b7Start fun i =>     EFXFourAgents.sanity_IsEFX0_neg.match_1 (fun i => Finset (Fin 7)) i       (fun isLt => Finset.instInsert.insert 0 (Finset.instInsert.insert 4 (Finset.instSingleton.singleton 6)))       (fun isLt => Finset.instSingleton.singleton 5) (fun isLt => Finset.instSingleton.singleton 1) fun isLt =>       Finset.instInsert.insert 2 (Finset.instSingleton.singleton 3))",
+      "EFXFourAgents.sanity_ParetoExtends_pos": "EFXFourAgents.ParetoExtends (fun x x_1 => 1)   (fun i => ite (Eq i 0) (Finset.instSingleton.singleton 0) Finset.instEmptyCollection.emptyCollection) fun i =>   Finset.instSingleton.singleton i",
+      "EFXFourAgents.sanity_b7PaddedPrice_neg": "Ne (EFXFourAgents.b7PaddedPrice 1 ⟨5, EFXFourAgents.sanity_b7PaddedPrice_neg._proof_2⟩) 1",
+      "EFXFourAgents.sanity_b7PaddedPrice_pos": "Eq (EFXFourAgents.b7PaddedPrice 1 ⟨7, EFXFourAgents.sanity_b7PaddedPrice_pos._proof_2⟩) 1",
+      "EFXFourAgents.sanity_b7PaddedStart_neg": "Not (SetLike.instMembership.mem (EFXFourAgents.b7PaddedStart 1 2) ⟨4, EFXFourAgents.sanity_b7PaddedStart_neg._proof_2⟩)",
+      "EFXFourAgents.sanity_b7PaddedStart_pos": "SetLike.instMembership.mem (EFXFourAgents.b7PaddedStart 1 2) ⟨7, EFXFourAgents.sanity_b7PaddedWanted_neg._proof_2⟩",
+      "EFXFourAgents.sanity_b7PaddedVal_neg": "Ne (EFXFourAgents.b7PaddedVal 1 1 ⟨7, EFXFourAgents.sanity_b7PaddedPrice_pos._proof_2⟩) 1",
+      "EFXFourAgents.sanity_b7PaddedVal_pos": "Eq (EFXFourAgents.b7PaddedVal 1 1 ⟨5, EFXFourAgents.sanity_b7PaddedPrice_neg._proof_2⟩) 12",
+      "EFXFourAgents.sanity_b7PaddedWanted_neg": "Not   (SetLike.instMembership.mem (EFXFourAgents.b7PaddedWanted 1 1) ⟨7, EFXFourAgents.sanity_b7PaddedWanted_neg._proof_2⟩)",
+      "EFXFourAgents.sanity_b7PaddedWanted_pos": "SetLike.instMembership.mem (EFXFourAgents.b7PaddedWanted 1 1) ⟨5, EFXFourAgents.sanity_b7PaddedWanted_pos._proof_2⟩",
+      "EFXFourAgents.sanity_b7PosVal_neg": "Ne (EFXFourAgents.b7PosVal 0 5) 0",
+      "EFXFourAgents.sanity_b7PosVal_pos": "Eq (EFXFourAgents.b7PosVal 0 5) 1",
+      "EFXFourAgents.sanity_b7Price_neg": "Ne (EFXFourAgents.b7Price 5) 10",
+      "EFXFourAgents.sanity_b7Price_pos": "Eq (EFXFourAgents.b7Price 5) 12",
+      "EFXFourAgents.sanity_b7Start_neg": "Not (SetLike.instMembership.mem (EFXFourAgents.b7Start 0) 4)",
+      "EFXFourAgents.sanity_b7Start_pos": "Eq (EFXFourAgents.b7Start 0) (Finset.instSingleton.singleton 1)",
+      "EFXFourAgents.sanity_b7Val_neg": "Ne (EFXFourAgents.b7Val 0 5) 12",
+      "EFXFourAgents.sanity_b7Val_pos": "Eq (EFXFourAgents.b7Val 1 5) 12",
+      "EFXFourAgents.sanity_b7Wanted_neg": "Not (SetLike.instMembership.mem (EFXFourAgents.b7Wanted 0) 5)",
+      "EFXFourAgents.sanity_b7Wanted_pos": "SetLike.instMembership.mem (EFXFourAgents.b7Wanted 1) 5",
+      "EFXFourAgents.sanity_bundleVal_neg": "Ne (EFXFourAgents.bundleVal EFXFourAgents.b7Val 0 (EFXFourAgents.b7Start 0)) 0",
+      "EFXFourAgents.sanity_bundleVal_pos": "Eq (EFXFourAgents.bundleVal EFXFourAgents.b7Val 0 (EFXFourAgents.b7Start 0)) 10",
+      "EFXFourAgents.sanity_favSet_neg": "Not (SetLike.instMembership.mem (EFXFourAgents.favSet EFXFourAgents.b7Val 0) 0)",
+      "EFXFourAgents.sanity_favSet_pos": "SetLike.instMembership.mem (EFXFourAgents.favSet EFXFourAgents.b7Val 0) 1",
+      "EFXFourAgents.sanity_pool_neg": "Ne (EFXFourAgents.pool EFXFourAgents.b7Start) Finset.instEmptyCollection.emptyCollection",
+      "EFXFourAgents.sanity_pool_pos": "Eq (EFXFourAgents.pool EFXFourAgents.b7Start) (Finset.instSingleton.singleton 4)",
+      "EFXFourAgents.single_wanter_unenvied_extension": "∀ {n m : Nat} (v : Fin n → Fin m → Real) (p : Fin m → Real) (W : Fin n → Finset (Fin m)),   EFXFourAgents.IsRestrictedVal v p W →     ∀ (X : Fin n → Finset (Fin m)),       EFXFourAgents.IsPartialAlloc X →         EFXFourAgents.IsEFX0 v X →           ∀ (g : Fin m),             Eq (EFXFourAgents.pool X) (Finset.instSingleton.singleton g) →               ∀ (i : Fin n),                 (∀ (j : Fin n), Ne j i → Not (SetLike.instMembership.mem (W j) g)) →                   (∀ (j : Fin n),                       Ne j i → Real.instLE.le (EFXFourAgents.bundleVal v j (X i)) (EFXFourAgents.bundleVal v j (X j))) →                     EFXFourAgents.ParetoExtends v X fun a => ite (Eq a i) (Finset.instInsert.insert g (X i)) (X a)",
+      "EFXFourAgents.single_wanter_unenvied_extension_nonvacuous": "Exists fun n =>   Exists fun m =>     Exists fun v =>       Exists fun p =>         Exists fun W =>           Exists fun x =>             Exists fun X =>               Exists fun x =>                 Exists fun x => Exists fun g => Exists fun x => Exists fun i => Exists fun x => Exists fun x => True",
+      "EFXFourAgents.sum_own_strict_of_pareto": "∀ {n m : Nat} (v : Fin n → Fin m → Real) {X X' : Fin n → Finset (Fin m)},   (∀ (i : Fin n), Real.instLE.le (EFXFourAgents.bundleVal v i (X i)) (EFXFourAgents.bundleVal v i (X' i))) →     ∀ {c : Fin n},       Real.instLT.lt (EFXFourAgents.bundleVal v c (X c)) (EFXFourAgents.bundleVal v c (X' c)) →         Real.instLT.lt (Finset.univ.sum fun i => EFXFourAgents.bundleVal v i (X i))           (Finset.univ.sum fun i => EFXFourAgents.bundleVal v i (X' i))",
+      "EFXFourAgents.sum_two_pow_lt": "∀ (k : Nat), instLTNat.lt ((Finset.range k).sum fun j => instHPow.hPow 2 j) (instHPow.hPow 2 k)"
+    },
+    "verify_axiom_queries_count": 113,
+    "trusted_definition_surface": [
+      "EFXFourAgents.envyWalk_adj._proof_2 (EFXFourAgents.ParetoCompletion)",
+      "EFXFourAgents.mem_b7PaddedWanted_emb._proof_2 (EFXFourAgents.B7Counterexample)",
+      "EFXFourAgents.sanity_IsEFX0_neg.match_1 (EFXFourAgents.Sanity)",
+      "EFXFourAgents.sanity_b7PaddedPrice_neg._proof_2 (EFXFourAgents.Sanity)",
+      "EFXFourAgents.sanity_b7PaddedPrice_pos._proof_2 (EFXFourAgents.Sanity)",
+      "EFXFourAgents.sanity_b7PaddedStart_neg._proof_2 (EFXFourAgents.Sanity)",
+      "EFXFourAgents.sanity_b7PaddedWanted_neg._proof_2 (EFXFourAgents.Sanity)",
+      "EFXFourAgents.sanity_b7PaddedWanted_pos._proof_2 (EFXFourAgents.Sanity)"
+    ],
+    "custom_definition_count": 8,
+    "spec_comparator_checked": 32,
+    "spec_comparator_theorems_checked": 10,
+    "spec_comparator_definitions_checked": 22,
+    "spec_mismatches": []
+  },
+  "kernel_fidelity": {
+    "ok": true,
+    "errors": [],
+    "spec_module": "Challenge",
+    "statements": {
+      "EFXFourAgents.b7_refutes_conjecture_e": "EFXFourAgents.IsRestrictedVal EFXFourAgents.b7Val EFXFourAgents.b7Price EFXFourAgents.b7Wanted ∧ EFXFourAgents.IsPartialAlloc EFXFourAgents.b7Start ∧ EFXFourAgents.pool EFXFourAgents.b7Start = {4} ∧ EFXFourAgents.IsEFX0 EFXFourAgents.b7Val EFXFourAgents.b7Start ∧ EFXFourAgents.IsUnenviedPool EFXFourAgents.b7Val EFXFourAgents.b7Start ∧ ¬∃ (Y : Fin 4 → Finset (Fin 7)), EFXFourAgents.ParetoExtends EFXFourAgents.b7Val EFXFourAgents.b7Start Y",
+      "EFXFourAgents.b7_has_complete_efx0_and_efxplus_extension": "(∃ (Y : Fin 4 → Finset (Fin 7)), EFXFourAgents.IsCompleteAlloc Y ∧ EFXFourAgents.IsEFX0 EFXFourAgents.b7Val Y) ∧ ∃ (Y : Fin 4 → Finset (Fin 7)), EFXFourAgents.ParetoExtendsPlus EFXFourAgents.b7Val EFXFourAgents.b7Start Y",
+      "EFXFourAgents.b7_strictly_positive_refutes_pareto_completion": "(∀ (i : Fin 4) (g : Fin 7), 0 < EFXFourAgents.b7PosVal i g) ∧ EFXFourAgents.IsPartialAlloc EFXFourAgents.b7Start ∧ EFXFourAgents.pool EFXFourAgents.b7Start = {4} ∧ EFXFourAgents.IsEFX0 EFXFourAgents.b7PosVal EFXFourAgents.b7Start ∧ EFXFourAgents.IsUnenviedPool EFXFourAgents.b7PosVal EFXFourAgents.b7Start ∧ ¬∃ (Y : Fin 4 → Finset (Fin 7)), EFXFourAgents.ParetoExtends EFXFourAgents.b7PosVal EFXFourAgents.b7Start Y",
+      "EFXFourAgents.conjecture_e_fails_all_m_ge_7": "∀ (k : ℕ), EFXFourAgents.IsRestrictedVal (EFXFourAgents.b7PaddedVal k) (EFXFourAgents.b7PaddedPrice k) (EFXFourAgents.b7PaddedWanted k) ∧ EFXFourAgents.IsPartialAlloc (EFXFourAgents.b7PaddedStart k) ∧ EFXFourAgents.pool (EFXFourAgents.b7PaddedStart k) = {⟨4, ⋯⟩} ∧ EFXFourAgents.IsEFX0 (EFXFourAgents.b7PaddedVal k) (EFXFourAgents.b7PaddedStart k) ∧ EFXFourAgents.IsUnenviedPool (EFXFourAgents.b7PaddedVal k) (EFXFourAgents.b7PaddedStart k) ∧ ¬∃ (Y : Fin 4 → Finset (Fin (7 + k))), EFXFourAgents.ParetoExtends (EFXFourAgents.b7PaddedVal k) (EFXFourAgents.b7PaddedStart k) Y",
+      "EFXFourAgents.envied_pool_reduction": "∀ {n m : ℕ} (v : Fin n → Fin m → ℝ), EFXFourAgents.IsNonnegVal v → ∀ (X : Fin n → Finset (Fin m)), EFXFourAgents.IsPartialAlloc X → EFXFourAgents.IsEFX0 v X → ∃ (Y : Fin n → Finset (Fin m)), EFXFourAgents.IsPartialAlloc Y ∧ EFXFourAgents.IsEFX0 v Y ∧ (∀ (i : Fin n), EFXFourAgents.bundleVal v i (X i) ≤ EFXFourAgents.bundleVal v i (Y i)) ∧ (EFXFourAgents.IsCompleteAlloc Y ∨ (EFXFourAgents.pool Y).Nonempty ∧ EFXFourAgents.IsUnenviedPool v Y)",
+      "EFXFourAgents.conjecture_e_holds_m_le_n_add_2": "∀ {n m : ℕ}, 2 ≤ n → m ≤ n + 2 → ∀ (v : Fin n → Fin m → ℝ), EFXFourAgents.IsNonnegVal v → ∀ (X : Fin n → Finset (Fin m)), EFXFourAgents.IsPartialAlloc X → EFXFourAgents.IsEFX0 v X → ∃ (Y : Fin n → Finset (Fin m)), EFXFourAgents.ParetoExtends v X Y",
+      "EFXFourAgents.distinct_favourites_efx0_reduction": "∀ {n m : ℕ} (v : Fin n → Fin m → ℝ), EFXFourAgents.IsNonnegVal v → ∀ (f : Fin n → Fin m), Function.Injective f → (∀ (i : Fin n), f i ∈ EFXFourAgents.favSet v i) → ∀ (B : Fin n → Finset (Fin m)), EFXFourAgents.IsPartialAlloc B → EFXFourAgents.IsEFX0 v B → EFXFourAgents.pool B = Finset.image f Finset.univ → (EFXFourAgents.IsCompleteAlloc fun (i : Fin n) => insert (f i) (B i)) ∧ EFXFourAgents.IsEFX0 v fun (i : Fin n) => insert (f i) (B i)",
+      "EFXFourAgents.hall_favourites_implies_efx0_from_smaller": "∀ {n m : ℕ}, 1 ≤ n → ∀ (v : Fin n → Fin m → ℝ), EFXFourAgents.IsNonnegVal v → (∀ (S : Finset (Fin n)), S.card ≤ (S.biUnion (EFXFourAgents.favSet v)).card) → (∀ m' < m, ∀ (v' : Fin n → Fin m' → ℝ), EFXFourAgents.IsNonnegVal v' → ∃ (X' : Fin n → Finset (Fin m')), EFXFourAgents.IsCompleteAlloc X' ∧ EFXFourAgents.IsEFX0 v' X') → ∃ (X : Fin n → Finset (Fin m)), EFXFourAgents.IsCompleteAlloc X ∧ EFXFourAgents.IsEFX0 v X",
+      "EFXFourAgents.single_wanter_unenvied_extension": "∀ {n m : ℕ} (v : Fin n → Fin m → ℝ) (p : Fin m → ℝ) (W : Fin n → Finset (Fin m)), EFXFourAgents.IsRestrictedVal v p W → ∀ (X : Fin n → Finset (Fin m)), EFXFourAgents.IsPartialAlloc X → EFXFourAgents.IsEFX0 v X → ∀ (g : Fin m), EFXFourAgents.pool X = {g} → ∀ (i : Fin n), (∀ (j : Fin n), j ≠ i → g ∉ W j) → (∀ (j : Fin n), j ≠ i → EFXFourAgents.bundleVal v j (X i) ≤ EFXFourAgents.bundleVal v j (X j)) → EFXFourAgents.ParetoExtends v X fun (a : Fin n) => if a = i then insert g (X i) else X a",
+      "EFXFourAgents.nondegenerate_perturbation_preserves_efx0_and_unenvied": "∀ {n m : ℕ} (v : Fin n → Fin m → ℝ),\n  EFXFourAgents.IsNonnegVal v →\n    ∃ (ε : ℝ),\n      0 < ε ∧\n        have v' := fun (i : Fin n) (g : Fin m) => v i g + ε * 2 ^ ↑g;\n        (∀ (i : Fin n) (g : Fin m), 0 < v' i g) ∧ (∀ (i : Fin n) (S T : Finset (Fin m)), S ≠ T → EFXFourAgents.bundleVal v' i S ≠ EFXFourAgents.bundleVal v' i T) ∧ (∀ (X : Fin n → Finset (Fin m)), EFXFourAgents.IsEFX0 v' X → EFXFourAgents.IsEFX0 v X) ∧ ∀ (X : Fin n → Finset (Fin m)), EFXFourAgents.IsUnenviedPool v' X → EFXFourAgents.IsUnenviedPool v X"
+    },
+    "statement_sha256": {
+      "EFXFourAgents.b7_refutes_conjecture_e": "b14db64e6c4fb1cdfc69f4796dbb6c191e4357a58110c573ca1cfd50fd44b1fe",
+      "EFXFourAgents.b7_has_complete_efx0_and_efxplus_extension": "7df7f8d5265cb6304a6867384debe697601a3590a54e9aab53065cdc3fe923fc",
+      "EFXFourAgents.b7_strictly_positive_refutes_pareto_completion": "98af51d31c4073d6a7822a4f16ab07153943696c894ab7e92de670bd6ae60014",
+      "EFXFourAgents.conjecture_e_fails_all_m_ge_7": "2182a2cf1cfe8810e1f9a37cdef4be089c0c17bb45f0a185e6bed6aa5ae72aa4",
+      "EFXFourAgents.envied_pool_reduction": "ef3aefdaf1aabc036048a9aa157e8826f1d3ff323dbc14d5fb0d479ce957ce5b",
+      "EFXFourAgents.conjecture_e_holds_m_le_n_add_2": "d7a85c685f8a37529f51bbc6c8b9fcb31b57cb2093f75dc8e28156375d2f9292",
+      "EFXFourAgents.distinct_favourites_efx0_reduction": "4b1c04fdd7e487691fc29cbc61531c80d4c64273c6670da0f2fa07bc5fecd439",
+      "EFXFourAgents.hall_favourites_implies_efx0_from_smaller": "b7f709f0a8825a0c69b50fe4e8fc7736d5a625a3655176a2d3177bb22c89ad13",
+      "EFXFourAgents.single_wanter_unenvied_extension": "55d88cfb88416efc089b2d26d480c3c00d76ebcae3ab3fbcf4d3f528383bad00",
+      "EFXFourAgents.nondegenerate_perturbation_preserves_efx0_and_unenvied": "05bfd1e1b127da8acc16c8b45cfe2318127ad33848d5dfcd59375c2d0d25a894"
+    },
+    "binders": {
+      "EFXFourAgents.b7_refutes_conjecture_e": 0,
+      "EFXFourAgents.b7_has_complete_efx0_and_efxplus_extension": 0,
+      "EFXFourAgents.b7_strictly_positive_refutes_pareto_completion": 0,
+      "EFXFourAgents.conjecture_e_fails_all_m_ge_7": 1,
+      "EFXFourAgents.envied_pool_reduction": 7,
+      "EFXFourAgents.conjecture_e_holds_m_le_n_add_2": 9,
+      "EFXFourAgents.distinct_favourites_efx0_reduction": 11,
+      "EFXFourAgents.hall_favourites_implies_efx0_from_smaller": 7,
+      "EFXFourAgents.single_wanter_unenvied_extension": 14,
+      "EFXFourAgents.nondegenerate_perturbation_preserves_efx0_and_unenvied": 4
+    },
+    "witness_coverage": {
+      "EFXFourAgents.b7_refutes_conjecture_e": "inapplicable",
+      "EFXFourAgents.b7_has_complete_efx0_and_efxplus_extension": "inapplicable",
+      "EFXFourAgents.b7_strictly_positive_refutes_pareto_completion": "inapplicable",
+      "EFXFourAgents.conjecture_e_fails_all_m_ge_7": "inapplicable",
+      "EFXFourAgents.envied_pool_reduction": "required",
+      "EFXFourAgents.conjecture_e_holds_m_le_n_add_2": "required",
+      "EFXFourAgents.distinct_favourites_efx0_reduction": "required",
+      "EFXFourAgents.hall_favourites_implies_efx0_from_smaller": "required",
+      "EFXFourAgents.single_wanter_unenvied_extension": "required",
+      "EFXFourAgents.nondegenerate_perturbation_preserves_efx0_and_unenvied": "required"
+    },
+    "nonvacuity": {
+      "EFXFourAgents.b7_refutes_conjecture_e": "True",
+      "EFXFourAgents.b7_has_complete_efx0_and_efxplus_extension": "True",
+      "EFXFourAgents.b7_strictly_positive_refutes_pareto_completion": "True",
+      "EFXFourAgents.conjecture_e_fails_all_m_ge_7": "∃ (k : ℕ), True",
+      "EFXFourAgents.envied_pool_reduction": "∃ (n : ℕ) (m : ℕ) (v : Fin n → Fin m → ℝ) (_ : EFXFourAgents.IsNonnegVal v) (X : Fin n → Finset (Fin m)) (_ : EFXFourAgents.IsPartialAlloc X) (_ : EFXFourAgents.IsEFX0 v X), True",
+      "EFXFourAgents.conjecture_e_holds_m_le_n_add_2": "∃ (n : ℕ) (m : ℕ) (_ : 2 ≤ n) (_ : m ≤ n + 2) (v : Fin n → Fin m → ℝ) (_ : EFXFourAgents.IsNonnegVal v) (X : Fin n → Finset (Fin m)) (_ : EFXFourAgents.IsPartialAlloc X) (_ : EFXFourAgents.IsEFX0 v X), True",
+      "EFXFourAgents.distinct_favourites_efx0_reduction": "∃ (n : ℕ) (m : ℕ) (v : Fin n → Fin m → ℝ) (_ : EFXFourAgents.IsNonnegVal v) (f : Fin n → Fin m) (_ : Function.Injective f) (_ : ∀ (i : Fin n), f i ∈ EFXFourAgents.favSet v i) (B : Fin n → Finset (Fin m)) (_ : EFXFourAgents.IsPartialAlloc B) (_ : EFXFourAgents.IsEFX0 v B) (_ : EFXFourAgents.pool B = Finset.image f Finset.univ), True",
+      "EFXFourAgents.hall_favourites_implies_efx0_from_smaller": "∃ (n : ℕ) (m : ℕ) (_ : 1 ≤ n) (v : Fin n → Fin m → ℝ) (_ : EFXFourAgents.IsNonnegVal v) (_ : ∀ (S : Finset (Fin n)), S.card ≤ (S.biUnion (EFXFourAgents.favSet v)).card) (_ : ∀ m' < m, ∀ (v' : Fin n → Fin m' → ℝ), EFXFourAgents.IsNonnegVal v' → ∃ (X' : Fin n → Finset (Fin m')), EFXFourAgents.IsCompleteAlloc X' ∧ EFXFourAgents.IsEFX0 v' X'), True",
+      "EFXFourAgents.single_wanter_unenvied_extension": "∃ (n : ℕ) (m : ℕ) (v : Fin n → Fin m → ℝ) (p : Fin m → ℝ) (W : Fin n → Finset (Fin m)) (_ : EFXFourAgents.IsRestrictedVal v p W) (X : Fin n → Finset (Fin m)) (_ : EFXFourAgents.IsPartialAlloc X) (_ : EFXFourAgents.IsEFX0 v X) (g : Fin m) (_ : EFXFourAgents.pool X = {g}) (i : Fin n) (_ : ∀ (j : Fin n), j ≠ i → g ∉ W j) (_ : ∀ (j : Fin n), j ≠ i → EFXFourAgents.bundleVal v j (X i) ≤ EFXFourAgents.bundleVal v j (X j)), True",
+      "EFXFourAgents.nondegenerate_perturbation_preserves_efx0_and_unenvied": "∃ (n : ℕ) (m : ℕ) (v : Fin n → Fin m → ℝ) (_ : EFXFourAgents.IsNonnegVal v), True"
+    },
+    "witnesses": {
+      "EFXFourAgents.b7_has_complete_efx0_and_efxplus_extension": [],
+      "EFXFourAgents.b7_refutes_conjecture_e": [],
+      "EFXFourAgents.b7_strictly_positive_refutes_pareto_completion": [],
+      "EFXFourAgents.conjecture_e_fails_all_m_ge_7": [],
+      "EFXFourAgents.conjecture_e_holds_m_le_n_add_2": [
+        "EFXFourAgents.conjecture_e_holds_m_le_n_add_2_nonvacuous"
+      ],
+      "EFXFourAgents.distinct_favourites_efx0_reduction": [
+        "EFXFourAgents.distinct_favourites_efx0_reduction_nonvacuous"
+      ],
+      "EFXFourAgents.envied_pool_reduction": [
+        "EFXFourAgents.envied_pool_reduction_nonvacuous"
+      ],
+      "EFXFourAgents.hall_favourites_implies_efx0_from_smaller": [
+        "EFXFourAgents.hall_favourites_implies_efx0_from_smaller_nonvacuous"
+      ],
+      "EFXFourAgents.nondegenerate_perturbation_preserves_efx0_and_unenvied": [
+        "EFXFourAgents.nondegenerate_perturbation_preserves_efx0_and_unenvied_nonvacuous"
+      ],
+      "EFXFourAgents.single_wanter_unenvied_extension": [
+        "EFXFourAgents.single_wanter_unenvied_extension_nonvacuous"
+      ]
+    },
+    "surface": [
+      "EFXFourAgents.ParetoExtends",
+      "EFXFourAgents.bundleVal",
+      "EFXFourAgents.IsEFX0",
+      "EFXFourAgents.IsCompleteAlloc",
+      "EFXFourAgents.pool",
+      "EFXFourAgents.IsPartialAlloc",
+      "EFXFourAgents.IsUnenviedPool",
+      "EFXFourAgents.b7Start",
+      "EFXFourAgents.b7Wanted",
+      "EFXFourAgents.b7Price",
+      "EFXFourAgents.b7Val",
+      "EFXFourAgents.IsRestrictedVal",
+      "EFXFourAgents.ParetoExtendsPlus",
+      "EFXFourAgents.IsEFXPlus",
+      "EFXFourAgents.b7PosVal",
+      "EFXFourAgents.b7PaddedStart",
+      "EFXFourAgents.b7PaddedWanted",
+      "EFXFourAgents.b7PaddedPrice",
+      "EFXFourAgents.b7PaddedVal",
+      "EFXFourAgents.IsNonnegVal",
+      "EFXFourAgents.favSet"
+    ],
+    "domain_model_surface": [
+      "EFXFourAgents.ParetoExtends",
+      "EFXFourAgents.bundleVal",
+      "EFXFourAgents.IsEFX0",
+      "EFXFourAgents.IsCompleteAlloc",
+      "EFXFourAgents.pool",
+      "EFXFourAgents.IsPartialAlloc",
+      "EFXFourAgents.IsUnenviedPool",
+      "EFXFourAgents.b7Start",
+      "EFXFourAgents.b7Wanted",
+      "EFXFourAgents.b7Price",
+      "EFXFourAgents.b7Val",
+      "EFXFourAgents.IsRestrictedVal",
+      "EFXFourAgents.ParetoExtendsPlus",
+      "EFXFourAgents.IsEFXPlus",
+      "EFXFourAgents.b7PosVal",
+      "EFXFourAgents.b7PaddedStart",
+      "EFXFourAgents.b7PaddedWanted",
+      "EFXFourAgents.b7PaddedPrice",
+      "EFXFourAgents.b7PaddedVal",
+      "EFXFourAgents.IsNonnegVal",
+      "EFXFourAgents.favSet"
+    ],
+    "footguns": [],
+    "orphan_instances": [],
+    "sanity_theorems": [
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "EFXFourAgents.IsEFX0",
+          "EFXFourAgents.b7Val",
+          "EFXFourAgents.b7Start"
+        ],
+        "name": "EFXFourAgents.sanity_IsEFX0_pos",
+        "statement": "EFXFourAgents.IsEFX0 EFXFourAgents.b7Val EFXFourAgents.b7Start"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "EFXFourAgents.b7PaddedPrice",
+          "EFXFourAgents.sanity_b7PaddedPrice_neg._proof_2"
+        ],
+        "name": "EFXFourAgents.sanity_b7PaddedPrice_neg",
+        "statement": "EFXFourAgents.b7PaddedPrice 1 ⟨5, EFXFourAgents.sanity_b7PaddedPrice_neg._proof_2⟩ ≠ 1"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "EFXFourAgents.b7PaddedVal",
+          "EFXFourAgents.sanity_b7PaddedPrice_pos._proof_2"
+        ],
+        "name": "EFXFourAgents.sanity_b7PaddedVal_neg",
+        "statement": "EFXFourAgents.b7PaddedVal 1 1 ⟨7, EFXFourAgents.sanity_b7PaddedPrice_pos._proof_2⟩ ≠ 1"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "EFXFourAgents.b7Start"
+        ],
+        "name": "EFXFourAgents.sanity_b7Start_pos",
+        "statement": "EFXFourAgents.b7Start 0 = {1}"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "EFXFourAgents.b7PaddedWanted",
+          "EFXFourAgents.sanity_b7PaddedWanted_neg._proof_2"
+        ],
+        "name": "EFXFourAgents.sanity_b7PaddedWanted_neg",
+        "statement": "⟨7, EFXFourAgents.sanity_b7PaddedWanted_neg._proof_2⟩ ∉ EFXFourAgents.b7PaddedWanted 1 1"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "EFXFourAgents.b7PaddedWanted",
+          "EFXFourAgents.sanity_b7PaddedWanted_pos._proof_2"
+        ],
+        "name": "EFXFourAgents.sanity_b7PaddedWanted_pos",
+        "statement": "⟨5, EFXFourAgents.sanity_b7PaddedWanted_pos._proof_2⟩ ∈ EFXFourAgents.b7PaddedWanted 1 1"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "EFXFourAgents.pool",
+          "EFXFourAgents.b7Start"
+        ],
+        "name": "EFXFourAgents.sanity_pool_pos",
+        "statement": "EFXFourAgents.pool EFXFourAgents.b7Start = {4}"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "EFXFourAgents.b7PosVal"
+        ],
+        "name": "EFXFourAgents.sanity_b7PosVal_neg",
+        "statement": "EFXFourAgents.b7PosVal 0 5 ≠ 0"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "EFXFourAgents.IsNonnegVal",
+          "EFXFourAgents.favSet",
+          "EFXFourAgents.IsCompleteAlloc",
+          "EFXFourAgents.IsEFX0"
+        ],
+        "name": "EFXFourAgents.hall_favourites_implies_efx0_from_smaller_nonvacuous",
+        "statement": "∃ (n : ℕ) (m : ℕ) (_ : 1 ≤ n) (v : Fin n → Fin m → ℝ) (_ : EFXFourAgents.IsNonnegVal v) (_ : ∀ (S : Finset (Fin n)), S.card ≤ (S.biUnion (EFXFourAgents.favSet v)).card) (_ : ∀ m' < m, ∀ (v' : Fin n → Fin m' → ℝ), EFXFourAgents.IsNonnegVal v' → ∃ (X' : Fin n → Finset (Fin m')), EFXFourAgents.IsCompleteAlloc X' ∧ EFXFourAgents.IsEFX0 v' X'), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "EFXFourAgents.IsUnenviedPool"
+        ],
+        "name": "EFXFourAgents.sanity_IsUnenviedPool_neg",
+        "statement": "¬EFXFourAgents.IsUnenviedPool (fun (x x_1 : Fin 1) => 1) fun (x : Fin 1) => ∅"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "EFXFourAgents.IsPartialAlloc"
+        ],
+        "name": "EFXFourAgents.sanity_IsPartialAlloc_neg",
+        "statement": "¬EFXFourAgents.IsPartialAlloc fun (x : Fin 2) => {0}"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "EFXFourAgents.IsCompleteAlloc",
+          "EFXFourAgents.b7Start"
+        ],
+        "name": "EFXFourAgents.sanity_IsCompleteAlloc_neg",
+        "statement": "¬EFXFourAgents.IsCompleteAlloc EFXFourAgents.b7Start"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "EFXFourAgents.ParetoExtendsPlus",
+          "EFXFourAgents.b7Val",
+          "EFXFourAgents.b7Start",
+          "EFXFourAgents.sanity_IsEFX0_neg.match_1"
+        ],
+        "name": "EFXFourAgents.sanity_ParetoExtendsPlus_pos",
+        "statement": "EFXFourAgents.ParetoExtendsPlus EFXFourAgents.b7Val EFXFourAgents.b7Start fun (i : Fin 4) =>\n  match i with\n  | ⟨0, isLt⟩ => {1, 4}\n  | ⟨1, isLt⟩ => {5}\n  | ⟨2, isLt⟩ => {2, 6}\n  | ⟨3, isLt⟩ => {0, 3}"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "EFXFourAgents.IsRestrictedVal",
+          "EFXFourAgents.b7PosVal",
+          "EFXFourAgents.b7Price",
+          "EFXFourAgents.b7Wanted"
+        ],
+        "name": "EFXFourAgents.sanity_IsRestrictedVal_neg",
+        "statement": "¬EFXFourAgents.IsRestrictedVal EFXFourAgents.b7PosVal EFXFourAgents.b7Price EFXFourAgents.b7Wanted"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "EFXFourAgents.IsEFX0",
+          "EFXFourAgents.b7Val",
+          "EFXFourAgents.sanity_IsEFX0_neg.match_1"
+        ],
+        "name": "EFXFourAgents.sanity_IsEFX0_neg",
+        "statement": "¬EFXFourAgents.IsEFX0 EFXFourAgents.b7Val fun (i : Fin 4) =>\n    match i with\n    | ⟨0, isLt⟩ => {1, 4}\n    | ⟨1, isLt⟩ => {5}\n    | ⟨2, isLt⟩ => {2, 6}\n    | ⟨3, isLt⟩ => {0, 3}"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "EFXFourAgents.b7PaddedStart",
+          "EFXFourAgents.sanity_b7PaddedWanted_neg._proof_2"
+        ],
+        "name": "EFXFourAgents.sanity_b7PaddedStart_pos",
+        "statement": "⟨7, EFXFourAgents.sanity_b7PaddedWanted_neg._proof_2⟩ ∈ EFXFourAgents.b7PaddedStart 1 2"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "EFXFourAgents.IsNonnegVal",
+          "EFXFourAgents.favSet",
+          "EFXFourAgents.IsPartialAlloc",
+          "EFXFourAgents.IsEFX0",
+          "EFXFourAgents.pool"
+        ],
+        "name": "EFXFourAgents.distinct_favourites_efx0_reduction_nonvacuous",
+        "statement": "∃ (n : ℕ) (m : ℕ) (v : Fin n → Fin m → ℝ) (_ : EFXFourAgents.IsNonnegVal v) (f : Fin n → Fin m) (_ : Function.Injective f) (_ : ∀ (i : Fin n), f i ∈ EFXFourAgents.favSet v i) (B : Fin n → Finset (Fin m)) (_ : EFXFourAgents.IsPartialAlloc B) (_ : EFXFourAgents.IsEFX0 v B) (_ : EFXFourAgents.pool B = Finset.image f Finset.univ), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "EFXFourAgents.IsRestrictedVal",
+          "EFXFourAgents.IsPartialAlloc",
+          "EFXFourAgents.IsEFX0",
+          "EFXFourAgents.pool",
+          "EFXFourAgents.bundleVal"
+        ],
+        "name": "EFXFourAgents.single_wanter_unenvied_extension_nonvacuous",
+        "statement": "∃ (n : ℕ) (m : ℕ) (v : Fin n → Fin m → ℝ) (p : Fin m → ℝ) (W : Fin n → Finset (Fin m)) (_ : EFXFourAgents.IsRestrictedVal v p W) (X : Fin n → Finset (Fin m)) (_ : EFXFourAgents.IsPartialAlloc X) (_ : EFXFourAgents.IsEFX0 v X) (g : Fin m) (_ : EFXFourAgents.pool X = {g}) (i : Fin n) (_ : ∀ (j : Fin n), j ≠ i → g ∉ W j) (_ : ∀ (j : Fin n), j ≠ i → EFXFourAgents.bundleVal v j (X i) ≤ EFXFourAgents.bundleVal v j (X j)), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "EFXFourAgents.b7Start"
+        ],
+        "name": "EFXFourAgents.sanity_b7Start_neg",
+        "statement": "4 ∉ EFXFourAgents.b7Start 0"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "EFXFourAgents.b7Val"
+        ],
+        "name": "EFXFourAgents.sanity_b7Val_neg",
+        "statement": "EFXFourAgents.b7Val 0 5 ≠ 12"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "EFXFourAgents.b7Wanted"
+        ],
+        "name": "EFXFourAgents.sanity_b7Wanted_pos",
+        "statement": "5 ∈ EFXFourAgents.b7Wanted 1"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "EFXFourAgents.bundleVal",
+          "EFXFourAgents.b7Val",
+          "EFXFourAgents.b7Start"
+        ],
+        "name": "EFXFourAgents.sanity_bundleVal_pos",
+        "statement": "EFXFourAgents.bundleVal EFXFourAgents.b7Val 0 (EFXFourAgents.b7Start 0) = 10"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "EFXFourAgents.b7PosVal"
+        ],
+        "name": "EFXFourAgents.sanity_b7PosVal_pos",
+        "statement": "EFXFourAgents.b7PosVal 0 5 = 1"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "EFXFourAgents.IsRestrictedVal",
+          "EFXFourAgents.b7Val",
+          "EFXFourAgents.b7Price",
+          "EFXFourAgents.b7Wanted"
+        ],
+        "name": "EFXFourAgents.sanity_IsRestrictedVal_pos",
+        "statement": "EFXFourAgents.IsRestrictedVal EFXFourAgents.b7Val EFXFourAgents.b7Price EFXFourAgents.b7Wanted"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "EFXFourAgents.b7Price"
+        ],
+        "name": "EFXFourAgents.sanity_b7Price_neg",
+        "statement": "EFXFourAgents.b7Price 5 ≠ 10"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "EFXFourAgents.pool",
+          "EFXFourAgents.b7Start"
+        ],
+        "name": "EFXFourAgents.sanity_pool_neg",
+        "statement": "EFXFourAgents.pool EFXFourAgents.b7Start ≠ ∅"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "EFXFourAgents.ParetoExtendsPlus",
+          "EFXFourAgents.b7Val",
+          "EFXFourAgents.b7Start"
+        ],
+        "name": "EFXFourAgents.sanity_ParetoExtendsPlus_neg",
+        "statement": "¬EFXFourAgents.ParetoExtendsPlus EFXFourAgents.b7Val EFXFourAgents.b7Start EFXFourAgents.b7Start"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "EFXFourAgents.IsNonnegVal",
+          "EFXFourAgents.IsPartialAlloc",
+          "EFXFourAgents.IsEFX0"
+        ],
+        "name": "EFXFourAgents.envied_pool_reduction_nonvacuous",
+        "statement": "∃ (n : ℕ) (m : ℕ) (v : Fin n → Fin m → ℝ) (_ : EFXFourAgents.IsNonnegVal v) (X : Fin n → Finset (Fin m)) (_ : EFXFourAgents.IsPartialAlloc X) (_ : EFXFourAgents.IsEFX0 v X), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "EFXFourAgents.ParetoExtends",
+          "EFXFourAgents.b7Val",
+          "EFXFourAgents.b7Start",
+          "EFXFourAgents.sanity_IsEFX0_neg.match_1"
+        ],
+        "name": "EFXFourAgents.sanity_ParetoExtends_neg",
+        "statement": "¬EFXFourAgents.ParetoExtends EFXFourAgents.b7Val EFXFourAgents.b7Start fun (i : Fin 4) =>\n    match i with\n    | ⟨0, isLt⟩ => {0, 4, 6}\n    | ⟨1, isLt⟩ => {5}\n    | ⟨2, isLt⟩ => {1}\n    | ⟨3, isLt⟩ => {2, 3}"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "EFXFourAgents.favSet",
+          "EFXFourAgents.b7Val"
+        ],
+        "name": "EFXFourAgents.sanity_favSet_neg",
+        "statement": "0 ∉ EFXFourAgents.favSet EFXFourAgents.b7Val 0"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "EFXFourAgents.bundleVal",
+          "EFXFourAgents.b7Val",
+          "EFXFourAgents.b7Start"
+        ],
+        "name": "EFXFourAgents.sanity_bundleVal_neg",
+        "statement": "EFXFourAgents.bundleVal EFXFourAgents.b7Val 0 (EFXFourAgents.b7Start 0) ≠ 0"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "EFXFourAgents.b7Price"
+        ],
+        "name": "EFXFourAgents.sanity_b7Price_pos",
+        "statement": "EFXFourAgents.b7Price 5 = 12"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "EFXFourAgents.b7PaddedPrice",
+          "EFXFourAgents.sanity_b7PaddedPrice_pos._proof_2"
+        ],
+        "name": "EFXFourAgents.sanity_b7PaddedPrice_pos",
+        "statement": "EFXFourAgents.b7PaddedPrice 1 ⟨7, EFXFourAgents.sanity_b7PaddedPrice_pos._proof_2⟩ = 1"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "EFXFourAgents.b7PaddedVal",
+          "EFXFourAgents.sanity_b7PaddedPrice_neg._proof_2"
+        ],
+        "name": "EFXFourAgents.sanity_b7PaddedVal_pos",
+        "statement": "EFXFourAgents.b7PaddedVal 1 1 ⟨5, EFXFourAgents.sanity_b7PaddedPrice_neg._proof_2⟩ = 12"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "EFXFourAgents.IsNonnegVal"
+        ],
+        "name": "EFXFourAgents.sanity_IsNonnegVal_neg",
+        "statement": "¬EFXFourAgents.IsNonnegVal fun (x x_1 : Fin 1) => -1"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "EFXFourAgents.IsCompleteAlloc"
+        ],
+        "name": "EFXFourAgents.sanity_IsCompleteAlloc_pos",
+        "statement": "EFXFourAgents.IsCompleteAlloc fun (i : Fin 2) => {i}"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "EFXFourAgents.ParetoExtends"
+        ],
+        "name": "EFXFourAgents.sanity_ParetoExtends_pos",
+        "statement": "EFXFourAgents.ParetoExtends (fun (x x_1 : Fin 2) => 1) (fun (i : Fin 2) => if i = 0 then {0} else ∅) fun (i : Fin 2) => {i}"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "EFXFourAgents.IsNonnegVal",
+          "EFXFourAgents.IsPartialAlloc",
+          "EFXFourAgents.IsEFX0"
+        ],
+        "name": "EFXFourAgents.conjecture_e_holds_m_le_n_add_2_nonvacuous",
+        "statement": "∃ (n : ℕ) (m : ℕ) (_ : 2 ≤ n) (_ : m ≤ n + 2) (v : Fin n → Fin m → ℝ) (_ : EFXFourAgents.IsNonnegVal v) (X : Fin n → Finset (Fin m)) (_ : EFXFourAgents.IsPartialAlloc X) (_ : EFXFourAgents.IsEFX0 v X), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "EFXFourAgents.IsEFXPlus"
+        ],
+        "name": "EFXFourAgents.sanity_IsEFXPlus_neg",
+        "statement": "¬EFXFourAgents.IsEFXPlus (fun (x x_1 : Fin 2) => 1) fun (i : Fin 2) => if i = 0 then {0, 1} else ∅"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "EFXFourAgents.IsPartialAlloc",
+          "EFXFourAgents.b7Start"
+        ],
+        "name": "EFXFourAgents.sanity_IsPartialAlloc_pos",
+        "statement": "EFXFourAgents.IsPartialAlloc EFXFourAgents.b7Start"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "EFXFourAgents.IsUnenviedPool",
+          "EFXFourAgents.b7Val",
+          "EFXFourAgents.b7Start"
+        ],
+        "name": "EFXFourAgents.sanity_IsUnenviedPool_pos",
+        "statement": "EFXFourAgents.IsUnenviedPool EFXFourAgents.b7Val EFXFourAgents.b7Start"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "EFXFourAgents.b7Wanted"
+        ],
+        "name": "EFXFourAgents.sanity_b7Wanted_neg",
+        "statement": "5 ∉ EFXFourAgents.b7Wanted 0"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "EFXFourAgents.IsNonnegVal",
+          "EFXFourAgents.b7Val"
+        ],
+        "name": "EFXFourAgents.sanity_IsNonnegVal_pos",
+        "statement": "EFXFourAgents.IsNonnegVal EFXFourAgents.b7Val"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "EFXFourAgents.IsEFXPlus",
+          "EFXFourAgents.b7Val",
+          "EFXFourAgents.sanity_IsEFX0_neg.match_1"
+        ],
+        "name": "EFXFourAgents.sanity_IsEFXPlus_pos",
+        "statement": "EFXFourAgents.IsEFXPlus EFXFourAgents.b7Val fun (i : Fin 4) =>\n  match i with\n  | ⟨0, isLt⟩ => {1, 4}\n  | ⟨1, isLt⟩ => {5}\n  | ⟨2, isLt⟩ => {2, 6}\n  | ⟨3, isLt⟩ => {0, 3}"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "EFXFourAgents.b7Val"
+        ],
+        "name": "EFXFourAgents.sanity_b7Val_pos",
+        "statement": "EFXFourAgents.b7Val 1 5 = 12"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "EFXFourAgents.IsNonnegVal"
+        ],
+        "name": "EFXFourAgents.nondegenerate_perturbation_preserves_efx0_and_unenvied_nonvacuous",
+        "statement": "∃ (n : ℕ) (m : ℕ) (v : Fin n → Fin m → ℝ) (_ : EFXFourAgents.IsNonnegVal v), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "EFXFourAgents.IsRestrictedVal",
+          "EFXFourAgents.b7PaddedVal",
+          "EFXFourAgents.b7PaddedPrice",
+          "EFXFourAgents.b7PaddedWanted",
+          "EFXFourAgents.ParetoExtends",
+          "EFXFourAgents.b7PaddedStart"
+        ],
+        "name": "EFXFourAgents.conjecture_e_fails_all_m_ge_7_nonvacuous",
+        "statement": "EFXFourAgents.IsRestrictedVal (EFXFourAgents.b7PaddedVal 0) (EFXFourAgents.b7PaddedPrice 0) (EFXFourAgents.b7PaddedWanted 0) ∧ ¬∃ (Y : Fin 4 → Finset (Fin (7 + 0))), EFXFourAgents.ParetoExtends (EFXFourAgents.b7PaddedVal 0) (EFXFourAgents.b7PaddedStart 0) Y"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "EFXFourAgents.favSet",
+          "EFXFourAgents.b7Val"
+        ],
+        "name": "EFXFourAgents.sanity_favSet_pos",
+        "statement": "1 ∈ EFXFourAgents.favSet EFXFourAgents.b7Val 0"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "EFXFourAgents.b7PaddedStart",
+          "EFXFourAgents.sanity_b7PaddedStart_neg._proof_2"
+        ],
+        "name": "EFXFourAgents.sanity_b7PaddedStart_neg",
+        "statement": "⟨4, EFXFourAgents.sanity_b7PaddedStart_neg._proof_2⟩ ∉ EFXFourAgents.b7PaddedStart 1 2"
+      }
+    ],
+    "definition_tests": {
+      "affirmative": [
+        "EFXFourAgents.conjecture_e_fails_all_m_ge_7_nonvacuous",
+        "EFXFourAgents.sanity_IsCompleteAlloc_pos",
+        "EFXFourAgents.sanity_IsEFX0_pos",
+        "EFXFourAgents.sanity_IsEFXPlus_pos",
+        "EFXFourAgents.sanity_IsNonnegVal_pos",
+        "EFXFourAgents.sanity_IsPartialAlloc_pos",
+        "EFXFourAgents.sanity_IsRestrictedVal_pos",
+        "EFXFourAgents.sanity_IsUnenviedPool_pos",
+        "EFXFourAgents.sanity_ParetoExtendsPlus_pos",
+        "EFXFourAgents.sanity_ParetoExtends_pos",
+        "EFXFourAgents.sanity_b7PaddedPrice_pos",
+        "EFXFourAgents.sanity_b7PaddedStart_pos",
+        "EFXFourAgents.sanity_b7PaddedVal_pos",
+        "EFXFourAgents.sanity_b7PaddedWanted_pos",
+        "EFXFourAgents.sanity_b7PosVal_pos",
+        "EFXFourAgents.sanity_b7Price_pos",
+        "EFXFourAgents.sanity_b7Start_pos",
+        "EFXFourAgents.sanity_b7Val_pos",
+        "EFXFourAgents.sanity_b7Wanted_pos",
+        "EFXFourAgents.sanity_bundleVal_pos",
+        "EFXFourAgents.sanity_favSet_pos",
+        "EFXFourAgents.sanity_pool_pos"
+      ],
+      "negative": [
+        "EFXFourAgents.sanity_IsCompleteAlloc_neg",
+        "EFXFourAgents.sanity_IsEFX0_neg",
+        "EFXFourAgents.sanity_IsEFXPlus_neg",
+        "EFXFourAgents.sanity_IsNonnegVal_neg",
+        "EFXFourAgents.sanity_IsPartialAlloc_neg",
+        "EFXFourAgents.sanity_IsRestrictedVal_neg",
+        "EFXFourAgents.sanity_IsUnenviedPool_neg",
+        "EFXFourAgents.sanity_ParetoExtendsPlus_neg",
+        "EFXFourAgents.sanity_ParetoExtends_neg",
+        "EFXFourAgents.sanity_b7PaddedPrice_neg",
+        "EFXFourAgents.sanity_b7PaddedStart_neg",
+        "EFXFourAgents.sanity_b7PaddedVal_neg",
+        "EFXFourAgents.sanity_b7PaddedWanted_neg",
+        "EFXFourAgents.sanity_b7PosVal_neg",
+        "EFXFourAgents.sanity_b7Price_neg",
+        "EFXFourAgents.sanity_b7Start_neg",
+        "EFXFourAgents.sanity_b7Val_neg",
+        "EFXFourAgents.sanity_b7Wanted_neg",
+        "EFXFourAgents.sanity_bundleVal_neg",
+        "EFXFourAgents.sanity_favSet_neg",
+        "EFXFourAgents.sanity_pool_neg"
+      ]
+    }
+  }
+}

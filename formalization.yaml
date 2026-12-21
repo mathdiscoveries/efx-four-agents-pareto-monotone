@@ -36,7 +36,7 @@ sources:
     authors:
       - "Tyler B. Hughes"
     type: original-proof
-    location: "https://mathdiscoveries.org/results/efx-four-agents-pareto-monotone"
+    location: "https://doi.org/10.5281/zenodo.25486519"
     relationship: other
     author_endorsement: participated
     note: >-
@@ -47,6 +47,8 @@ sources:
       reductions. General 4-agent additive EFX existence remains open. AI
       systems generated and checked this work. No human mathematician has yet
       refereed the proof.
+      Companion page: https://mathdiscoveries.org/results/efx-four-agents-pareto-monotone.
+    id: "https://doi.org/10.5281/zenodo.25486519"
   - title: "EFX Need Not Exist"
     authors:
       - "Hannaneh Akrami"

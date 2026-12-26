@@ -1,0 +1,239 @@
+{
+  "checks": [
+    {
+      "detail": "",
+      "name": "b7_start_efx0_and_unenvied",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "exhaustive_16384_partitions_b7_and_pos",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "named_c2_witnesses_verified",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "b7_lex_exceeding_efx0_witness_verified",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "floor_partitions_unique_violation_b7_and_pos",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "padded_starts_k1_to_k8",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "perturbation_128_distinct_bundles_per_agent",
+      "ok": true
+    }
+  ],
+  "input_params": [
+    {
+      "key": "pad_max_k",
+      "note": "input_param: maximum padding count k tested directly in compute.py",
+      "raw": "8"
+    }
+  ],
+  "schema": "paper-numbers-v1",
+  "tables": {},
+  "values": {
+    "b7_efx0_count": {
+      "auxiliary": false,
+      "key": "b7_efx0_count",
+      "note": "Complete EFX0 allocations of B7",
+      "ratio": null,
+      "raw": "14",
+      "tex": "14",
+      "word": "fourteen"
+    },
+    "b7_efx0_floors_count": {
+      "auxiliary": false,
+      "key": "b7_efx0_floors_count",
+      "note": "Pareto-monotone complete EFX0 completions of b7Start under B7",
+      "ratio": null,
+      "raw": "0",
+      "tex": "0",
+      "word": "zero"
+    },
+    "b7_efxplus_count": {
+      "auxiliary": false,
+      "key": "b7_efxplus_count",
+      "note": "Complete EFX+ allocations of B7",
+      "ratio": null,
+      "raw": "1117",
+      "tex": "1117",
+      "word": "one thousand one hundred seventeen"
+    },
+    "b7_efxplus_floors_count": {
+      "auxiliary": false,
+      "key": "b7_efxplus_floors_count",
+      "note": "Pareto-monotone complete EFX+ completions of b7Start under B7",
+      "ratio": null,
+      "raw": "4",
+      "tex": "4",
+      "word": "four"
+    },
+    "b7_floors_count": {
+      "auxiliary": false,
+      "key": "b7_floors_count",
+      "note": "Complete allocations of B7 meeting all four starting floors (10,12,6,8)",
+      "ratio": null,
+      "raw": "4",
+      "tex": "4",
+      "word": "four"
+    },
+    "b7_pert_denom": {
+      "auxiliary": false,
+      "key": "b7_pert_denom",
+      "note": "Exact denominator 2^7 + 1 = 129 of perturbation epsilon = 1/129 on B7",
+      "ratio": null,
+      "raw": "129",
+      "tex": "129",
+      "word": "one hundred twenty-nine"
+    },
+    "b7_subsets_per_agent": {
+      "auxiliary": false,
+      "key": "b7_subsets_per_agent",
+      "note": "Distinct perturbed bundle values 2^7 = 128 verified per agent on B7",
+      "ratio": null,
+      "raw": "128",
+      "tex": "128",
+      "word": "one hundred twenty-eight"
+    },
+    "pad_max_k": {
+      "auxiliary": false,
+      "key": "pad_max_k",
+      "note": "input_param: maximum padding count k tested directly in compute.py",
+      "ratio": null,
+      "raw": "8",
+      "tex": "8",
+      "word": "eight"
+    },
+    "pad_max_m": {
+      "auxiliary": false,
+      "key": "pad_max_m",
+      "note": "Maximum padded item count m = 7 + k verified directly",
+      "ratio": null,
+      "raw": "15",
+      "tex": "15",
+      "word": "fifteen"
+    },
+    "pos_e0_a0_val": {
+      "auxiliary": false,
+      "key": "pos_e0_a0_val",
+      "note": "Agent 0 own value when placing e into X*_0 under B7_pos",
+      "ratio": null,
+      "raw": "1900",
+      "tex": "1900",
+      "word": "one thousand nine hundred"
+    },
+    "pos_e1_a1_val": {
+      "auxiliary": false,
+      "key": "pos_e1_a1_val",
+      "note": "Agent 1 own value when placing e into X*_1 under B7_pos",
+      "ratio": null,
+      "raw": "2100",
+      "tex": "2100",
+      "word": "two thousand one hundred"
+    },
+    "pos_e2_a2_val": {
+      "auxiliary": false,
+      "key": "pos_e2_a2_val",
+      "note": "Agent 2 own value when placing e into X*_2 under B7_pos",
+      "ratio": null,
+      "raw": "601",
+      "tex": "601",
+      "word": "six hundred one"
+    },
+    "pos_e3_a3_val": {
+      "auxiliary": false,
+      "key": "pos_e3_a3_val",
+      "note": "Agent 3 own value when placing e into X*_3 under B7_pos",
+      "ratio": null,
+      "raw": "801",
+      "tex": "801",
+      "word": "eight hundred one"
+    },
+    "pos_efx0_count": {
+      "auxiliary": false,
+      "key": "pos_efx0_count",
+      "note": "Complete EFX0 (= EFX+) allocations of strictly positive scaling B7_pos",
+      "ratio": null,
+      "raw": "14",
+      "tex": "14",
+      "word": "fourteen"
+    },
+    "pos_efx0_floors_count": {
+      "auxiliary": false,
+      "key": "pos_efx0_floors_count",
+      "note": "Pareto-monotone complete EFX0 completions of b7Start under B7_pos",
+      "ratio": null,
+      "raw": "0",
+      "tex": "0",
+      "word": "zero"
+    },
+    "pos_efxplus_count": {
+      "auxiliary": false,
+      "key": "pos_efxplus_count",
+      "note": "Complete EFX+ allocations of strictly positive scaling B7_pos",
+      "ratio": null,
+      "raw": "14",
+      "tex": "14",
+      "word": "fourteen"
+    },
+    "pos_efxplus_floors_count": {
+      "auxiliary": false,
+      "key": "pos_efxplus_floors_count",
+      "note": "Pareto-monotone complete EFX+ completions of b7Start under B7_pos",
+      "ratio": null,
+      "raw": "0",
+      "tex": "0",
+      "word": "zero"
+    },
+    "pos_floors_count": {
+      "auxiliary": false,
+      "key": "pos_floors_count",
+      "note": "Complete allocations of B7_pos meeting all four starting floors (1000,1200,600,800)",
+      "ratio": null,
+      "raw": "4",
+      "tex": "4",
+      "word": "four"
+    },
+    "total_partitions": {
+      "auxiliary": false,
+      "key": "total_partitions",
+      "note": "All 4^7 complete partitions of 7 items among 4 agents",
+      "ratio": null,
+      "raw": "16384",
+      "tex": "16{,}384",
+      "word": "sixteen thousand three hundred eighty-four"
+    },
+    "w_efxplus_a0_val": {
+      "auxiliary": false,
+      "key": "w_efxplus_a0_val",
+      "note": "Agent 0 own value in Pareto-monotone EFX+ witness ({b,e},{f},{c,g},{a,d})",
+      "ratio": null,
+      "raw": "19",
+      "tex": "19",
+      "word": "nineteen"
+    },
+    "w_efxplus_a1_val": {
+      "auxiliary": false,
+      "key": "w_efxplus_a1_val",
+      "note": "Agent 1 own value when placing e into X*_1 under B7",
+      "ratio": null,
+      "raw": "21",
+      "tex": "21",
+      "word": "twenty-one"
+    }
+  }
+}

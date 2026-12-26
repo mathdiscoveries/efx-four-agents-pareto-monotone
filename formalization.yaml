@@ -257,6 +257,15 @@ sources:
       additive agents and up to nine goods; Lemma 5 establishes the four-agent
       distinct-favourites hand-layer case. Read in full (2026-12-14,
       2026-12-17): arXiv:2608.08590v1 PDF, Sections 1-9 and Appendix A.
+  - title: "EFX exists for four agents along a cycle or at most ten goods"
+    authors:
+      - "Yaqiao Li"
+    id: "https://arxiv.org/abs/2612.36871"
+    type: paper
+    location: "arXiv:2612.36871v1, Theorem 2"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Theorem 2 states that complete EFX allocations, with the deletion test over every good including zero-valued ones, exist for four agents with nonnegative additive valuations and at most ten goods, by a partially computer-assisted proof; an unrefereed preprint. Read in part (2026-12-25): arXiv:2612.36871v1 PDF, abstract, Sections 1 and 1.1, the opening of Sections 2 and 7, and the proof of Theorem 2 in Section 9.1."
 
 related_formalizations: []
 
